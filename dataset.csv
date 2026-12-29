@@ -1,0 +1,1125 @@
+Area_SqFt,Rooms,Build_Year,Location,Street_Type,Furnishing,Property_Type,Has_Pool,Price
+2473.192784156178,4.0,1992,Jaipur,Residential Lane,Furnished,Apartment,No,568486.0
+2353.4727107100757,4.0,2006,Indore,Corner Plot,Unfurnished,Apartment,Yes,577214.0
+2212.2220046365906,3.0,2012,Jaipur,Highway Facing,Semi-Furnished,Duplex,No,581300.0
+2823.8865960263993,6.0,1993,Lucknow,Main Road,Unfurnished,Villa,Yes,794614.0
+1869.6487205446572,5.0,2012,Jaipur,Corner Plot,Semi-Furnished,Apartment,No,493086.0
+2073.802250392424,5.0,1986,Kanpur,Residential Lane,Semi-Furnished,Apartment,No,470693.0
+2103.0428859408325,3.0,2020,Indore,Corner Plot,,Apartment,No,552164.0
+4316.818615168395,6.0,2008,Lucknow,Corner Plot,Semi-Furnished,Apartment,No,988286.8189624897
+2520.1675370921716,4.0,2019,Prayagraj,Residential Lane,Semi-Furnished,Apartment,No,583210.0
+2382.1948872719604,3.0,2017,Jaipur,Gated Society,Semi-Furnished,Independent House,Yes,694155.0
+2160.394433130816,6.0,1998,Prayagraj,Residential Lane,Furnished,Apartment,No,552135.0
+2117.2063779571195,4.0,2016,Lucknow,Gated Society,Semi-Furnished,Duplex,No,608117.0
+1906.0709504795723,4.0,2013,Indore,Highway Facing,Semi-Furnished,Duplex,Yes,551382.0
+1393.1676631512605,6.0,1990,Lucknow,Corner Plot,Semi-Furnished,Duplex,No,480838.0
+1774.2763880894229,2.0,2023,Delhi,Main Road,Semi-Furnished,Apartment,No,516094.0
+1457.835514721845,7.0,1992,Kanpur,Gated Society,Semi-Furnished,Apartment,No,423867.0
+1833.6666588732642,2.0,1996,Noida,Highway Facing,Furnished,Apartment,No,461212.0
+2256.2912254023167,3.0,2012,Prayagraj,Main Road,Semi-Furnished,Independent House,Yes,594145.0
+825.6824720987088,7.0,2016,Jaipur,Highway Facing,Semi-Furnished,Apartment,No,373669.0
+2124.4899479764013,3.0,1990,Jaipur,Main Road,Furnished,Independent House,No,587632.0
+2634.3200426128697,5.0,2020,Gurugram,Highway Facing,Furnished,Apartment,Yes,759944.0
+2121.095773703121,3.0,2024,Lucknow,Main Road,Furnished,Duplex,Yes,670503.0
+,5.0,2000,Delhi,Corner Plot,Semi-Furnished,Apartment,No,585692.0
+2342.9355368366328,2.0,2019,Indore,Highway Facing,Unfurnished,Apartment,No,513401.0
+2669.698782572196,7.0,2009,Prayagraj,Residential Lane,Furnished,Independent House,No,741340.0
+2777.1410657764764,2.0,2020,Delhi,Gated Society,Furnished,Apartment,No,767737.0
+2676.976224437044,2.0,1996,Kanpur,Gated Society,Semi-Furnished,Duplex,No,664507.0
+1134.9930845084698,2.0,2012,Delhi,Gated Society,Furnished,Independent House,No,471846.0
+3013.916826359204,2.0,2012,Kanpur,Gated Society,Unfurnished,Independent House,No,692447.0
+2129.817363145244,7.0,2015,Delhi,Corner Plot,Furnished,Apartment,No,686516.0
+1954.4167763631385,3.0,2009,Kanpur,Residential Lane,Unfurnished,Apartment,No,428810.0
+2549.3119029960885,3.0,2011,Noida,Main Road,Unfurnished,Apartment,No,583833.0
+2447.3757211688035,3.0,2010,Delhi,Gated Society,,Apartment,No,720548.0
+1549.2039082000697,7.0,2000,Gurugram,Corner Plot,Semi-Furnished,Apartment,Yes,553767.0
+1539.9275442484102,3.0,2006,Kanpur,Main Road,Furnished,Villa,No,551212.0
+1708.7838495039273,2.0,1992,Lucknow,Corner Plot,Semi-Furnished,Apartment,No,376354.0
+2225.064511947098,4.0,2024,Prayagraj,Residential Lane,Semi-Furnished,Apartment,No,509383.0
+1836.0174443773867,5.0,2010,Prayagraj,Main Road,Semi-Furnished,Apartment,Yes,524827.0
+2136.489624541947,7.0,2009,Prayagraj,Main Road,Unfurnished,Independent House,No,603139.0
+3367.185908356948,4.0,1996,Gurugram,Gated Society,Furnished,Apartment,No,851078.0
+2584.500810022994,5.0,2017,Prayagraj,Residential Lane,Semi-Furnished,Independent House,No,654808.0
+2129.3733194031606,3.0,2003,Delhi,Gated Society,Semi-Furnished,Independent House,No,638105.0
+2389.2374722711124,5.0,2008,Gurugram,Corner Plot,Furnished,Villa,No,797935.0
+2445.4591414010547,2.0,2017,Gurugram,Corner Plot,Furnished,Apartment,No,650435.0
+1969.8201153342623,3.0,2019,Noida,Gated Society,Unfurnished,Apartment,No,528162.0
+1875.8493836806838,5.0,1995,Lucknow,Main Road,Unfurnished,Apartment,No,470946.0
+2503.455355755791,4.0,2019,Noida,Main Road,Unfurnished,Apartment,No,611440.0
+3054.072876711629,2.0,2019,Delhi,Main Road,,Villa,Yes,894422.0
+2575.07413421223,2.0,2020,Delhi,Highway Facing,Furnished,Apartment,Yes,701929.0
+3251.774701911984,6.0,1989,Delhi,Corner Plot,Semi-Furnished,Villa,No,942094.0
+2543.2658993786854,6.0,2023,Noida,Gated Society,Semi-Furnished,Independent House,No,779298.0
+2688.9413618524345,2.0,2022,Prayagraj,Residential Lane,Semi-Furnished,Duplex,Yes,679739.0
+5648.32178306601,7.0,2003,Prayagraj,Main Road,Unfurnished,Apartment,No,1355674.0535823433
+2302.4167891420443,5.0,1990,Gurugram,Gated Society,Semi-Furnished,Independent House,No,690306.0
+1764.5540117394312,7.0,1987,Noida,Corner Plot,Semi-Furnished,Independent House,No,544324.0
+2556.1569599575423,2.0,1987,Kanpur,Main Road,Semi-Furnished,Apartment,No,532557.0
+2011.2393198528575,,2016,Jaipur,Gated Society,Furnished,Duplex,No,698661.0
+2107.5610659369586,4.0,2004,Jaipur,Main Road,Furnished,Apartment,Yes,587094.0
+2990.215069902254,4.0,1996,Indore,Corner Plot,Furnished,Apartment,No,662008.0
+2454.4983725026154,3.0,2012,Delhi,Corner Plot,Unfurnished,Independent House,Yes,678874.0
+1148.0114156146794,5.0,1997,Prayagraj,Gated Society,Unfurnished,Villa,No,453967.0
+1473.8717361386468,7.0,1989,Delhi,Main Road,Semi-Furnished,Duplex,Yes,648863.0
+2954.807788100986,2.0,2006,Delhi,Gated Society,Furnished,Apartment,No,744065.0
+2320.2757007518776,6.0,2015,Gurugram,Gated Society,Semi-Furnished,Independent House,No,722931.0
+1845.6486509076285,6.0,1998,Delhi,Highway Facing,Furnished,Apartment,Yes,641824.0
+2384.7718085697884,3.0,2012,Jaipur,Residential Lane,Semi-Furnished,Independent House,No,598958.0
+1915.148259306901,2.0,1989,Gurugram,Main Road,Semi-Furnished,Independent House,Yes,581398.0
+2968.2364683236337,7.0,1986,Jaipur,Corner Plot,Unfurnished,Independent House,No,713664.0
+2652.843883953431,4.0,2018,Kanpur,Main Road,Unfurnished,Apartment,No,631656.0
+2739.851057201545,6.0,2013,Indore,Main Road,Semi-Furnished,Apartment,Yes,715326.0
+2411.235996916619,6.0,1986,Gurugram,Highway Facing,Furnished,Apartment,No,646834.0
+1594.3114523340885,2.0,1987,Gurugram,Gated Society,Unfurnished,Independent House,No,473554.0
+2538.8586597108624,3.0,2012,Kanpur,Gated Society,Semi-Furnished,Independent House,No,633278.0
+2632.3186756416453,2.0,1998,Gurugram,Main Road,Furnished,Independent House,No,691849.0
+2267.3780240867354,4.0,2001,Delhi,Main Road,Semi-Furnished,Duplex,No,722050.0
+2639.830172421864,7.0,2010,Kanpur,Residential Lane,Semi-Furnished,Apartment,No,636412.0
+2668.2711508083557,7.0,2002,Gurugram,Highway Facing,Furnished,Apartment,No,716306.0
+2097.202182591775,2.0,2001,Noida,Corner Plot,Furnished,Apartment,Yes,564036.0
+1002.8252359002997,2.0,2002,Jaipur,Residential Lane,Semi-Furnished,Independent House,Yes,337270.0
+1095.8375882504745,6.0,1990,Indore,Residential Lane,Furnished,Independent House,No,415465.0
+2473.1179874306395,6.0,2006,Kanpur,Corner Plot,Unfurnished,Apartment,Yes,603065.0
+2638.616312463073,7.0,2014,Gurugram,Main Road,Semi-Furnished,Independent House,Yes,823165.0
+2883.083828905421,6.0,1990,Lucknow,Highway Facing,Furnished,Independent House,No,731411.0
+3215.8391822961817,7.0,2022,Gurugram,Corner Plot,Furnished,Independent House,No,920438.0
+,6.0,2007,Noida,Gated Society,Semi-Furnished,Apartment,No,521253.0
+2160.5792798934094,7.0,2019,Delhi,Gated Society,Unfurnished,Duplex,No,723076.0
+2404.1302303542197,2.0,2018,Gurugram,Main Road,Semi-Furnished,Independent House,Yes,683072.0
+2134.0819943489205,,2021,Kanpur,Highway Facing,Furnished,Villa,Yes,661582.0
+,5.0,2009,Delhi,Residential Lane,Unfurnished,Apartment,No,649645.0
+1827.9728387337786,7.0,2017,Jaipur,Main Road,Furnished,Duplex,No,598689.0
+2656.173069650919,4.0,2023,Kanpur,Highway Facing,Semi-Furnished,Apartment,Yes,607511.0
+2386.173024121928,6.0,2017,Jaipur,Highway Facing,Unfurnished,Apartment,No,578836.0
+1599.7352594885913,2.0,1988,Noida,Gated Society,Unfurnished,Apartment,No,387446.0
+2907.8362301172765,6.0,2013,Lucknow,Gated Society,Semi-Furnished,Independent House,Yes,806607.0
+2427.3891967730356,4.0,2011,Gurugram,Residential Lane,Furnished,Apartment,No,673112.0
+1276.2973948990152,4.0,1996,Indore,Residential Lane,Semi-Furnished,Apartment,No,315242.0
+3180.189990194843,6.0,1992,Delhi,Corner Plot,Semi-Furnished,Apartment,No,804859.0
+2018.8994611193002,3.0,2020,Delhi,Main Road,Unfurnished,Independent House,Yes,631937.0
+1269.1444536568492,2.0,1993,Delhi,Gated Society,Semi-Furnished,Apartment,Yes,472178.0
+2778.480906858745,7.0,1986,Gurugram,Residential Lane,Unfurnished,Independent House,No,717074.0
+2459.4284578588126,5.0,1990,Delhi,Main Road,Unfurnished,Apartment,Yes,636161.0
+1830.1426828462165,2.0,1991,Delhi,Main Road,Semi-Furnished,Duplex,No,546034.0
+1463.2043259934148,2.0,2016,Jaipur,Highway Facing,Furnished,Duplex,Yes,504457.0
+1884.48589621587,6.0,2013,Indore,Highway Facing,Furnished,Villa,No,640564.0
+2963.720247972158,5.0,2014,Jaipur,Corner Plot,Furnished,Duplex,No,745201.0
+2117.567118280646,3.0,2003,Lucknow,Main Road,Furnished,Apartment,No,533862.0
+2714.6231162311037,2.0,1987,Gurugram,Gated Society,Semi-Furnished,Apartment,Yes,699320.0
+2729.5348796928815,5.0,1992,Indore,Highway Facing,Unfurnished,Duplex,Yes,693222.0
+2048.3047389189046,3.0,1991,Delhi,Gated Society,Furnished,Apartment,No,571059.0
+1281.62145536238,3.0,1985,Lucknow,Highway Facing,Furnished,Apartment,No,365456.0
+1343.8539545618528,6.0,2021,Kanpur,Main Road,Semi-Furnished,Apartment,No,435202.0
+2734.5024795950044,2.0,2001,Indore,Residential Lane,Semi-Furnished,Apartment,No,559053.0
+2293.975990970368,5.0,2010,Prayagraj,Residential Lane,Furnished,Apartment,No,553604.0
+1303.7238577130202,2.0,2021,Noida,Corner Plot,Furnished,Apartment,No,425004.0
+2340.8163538726317,5.0,1991,Delhi,Residential Lane,Semi-Furnished,Villa,No,746435.0
+1179.8678077123818,7.0,1985,Lucknow,Highway Facing,Furnished,Apartment,Yes,404564.0
+1692.2217146390026,2.0,2023,Kanpur,Residential Lane,Semi-Furnished,Duplex,No,438470.0
+2172.6052524953834,3.0,2020,Gurugram,Highway Facing,Unfurnished,Villa,No,647925.0
+1935.9325756120386,,1993,Delhi,Main Road,Semi-Furnished,Independent House,No,601040.0
+1761.6767103239974,3.0,2021,Gurugram,Residential Lane,Furnished,Apartment,Yes,549138.0
+2565.0554676384118,2.0,1996,Indore,Highway Facing,Semi-Furnished,Villa,No,670293.0
+2907.4477373725304,7.0,1992,Delhi,Corner Plot,Furnished,Duplex,Yes,912260.0
+2436.290020522922,3.0,2005,Jaipur,Gated Society,Semi-Furnished,Apartment,No,588271.0
+2092.198552816718,6.0,2002,Lucknow,Highway Facing,Furnished,Villa,No,660047.0
+,4.0,2018,Gurugram,Residential Lane,Semi-Furnished,Apartment,No,584395.0
+2426.9137181542674,,2006,Noida,Main Road,Unfurnished,Independent House,No,643510.0
+2245.2561941014833,4.0,2023,Prayagraj,Main Road,Semi-Furnished,Independent House,Yes,652525.0
+2705.905130581215,,1994,Jaipur,Corner Plot,Semi-Furnished,Apartment,Yes,610312.0
+2034.8017315512543,7.0,1988,Prayagraj,Main Road,Furnished,Duplex,No,595978.0
+1675.5974559654542,4.0,2021,Gurugram,Corner Plot,Semi-Furnished,Duplex,No,573055.0
+2172.7949596911617,6.0,2018,Lucknow,Corner Plot,Furnished,Duplex,Yes,716450.0
+2841.906602911,6.0,1994,Delhi,Residential Lane,Furnished,Duplex,Yes,880323.0
+2457.7099213543374,7.0,2007,Gurugram,Corner Plot,Unfurnished,Apartment,No,667335.0
+2981.27733639442,7.0,2001,Indore,Highway Facing,Furnished,Apartment,Yes,753756.0
+3496.55700076799,7.0,2021,Delhi,Highway Facing,Furnished,Independent House,Yes,1031661.0
+2162.037616752075,2.0,1989,Noida,Corner Plot,,Apartment,No,496390.0
+2181.7801649194116,7.0,2021,Prayagraj,Corner Plot,Furnished,Duplex,Yes,740422.0
+700.0,6.0,1987,Noida,Highway Facing,Unfurnished,Independent House,No,310136.0
+2805.911192698002,5.0,2017,Indore,Main Road,Furnished,Apartment,Yes,735009.0
+1689.4518017209523,6.0,2015,Noida,Highway Facing,Furnished,Duplex,No,623800.0
+1754.073244058858,3.0,2016,Gurugram,Main Road,Semi-Furnished,Apartment,Yes,557654.0
+2078.3414675508106,4.0,2014,Delhi,Residential Lane,Furnished,Independent House,Yes,689116.0
+2296.5502064397792,3.0,1988,Delhi,Corner Plot,Furnished,Independent House,No,657932.0
+2857.275645908663,4.0,2002,Indore,Gated Society,Semi-Furnished,Independent House,No,686692.0
+1262.2023319159514,6.0,1995,Jaipur,Highway Facing,Furnished,Apartment,No,428089.0
+2137.854519972552,5.0,2001,Delhi,Gated Society,Semi-Furnished,Apartment,Yes,644165.0
+2334.0903925741595,7.0,1995,Delhi,Corner Plot,Furnished,Independent House,No,728983.0
+1184.275161040729,3.0,2022,Prayagraj,Highway Facing,Furnished,Independent House,Yes,422769.0
+2722.7765154054437,4.0,1992,Delhi,Main Road,Furnished,Apartment,Yes,739726.0
+3094.5857094348253,4.0,2013,Prayagraj,Corner Plot,Unfurnished,Apartment,Yes,642562.0
+3100.9620122512024,5.0,2020,Indore,Main Road,Furnished,Independent House,No,833192.0
+2689.9059460761896,4.0,1997,Prayagraj,Residential Lane,Semi-Furnished,Apartment,Yes,571063.0
+2868.3352548794646,5.0,2022,Gurugram,Highway Facing,Furnished,Apartment,No,775458.0
+3521.114455009501,5.0,2017,Indore,Residential Lane,Furnished,Independent House,No,852194.0
+2064.0524396136716,2.0,1997,Kanpur,Residential Lane,Unfurnished,Apartment,Yes,421054.0
+2705.6165783392653,3.0,2024,Gurugram,Highway Facing,Furnished,Duplex,No,779556.0
+2232.7967034560957,3.0,1996,Noida,Corner Plot,Unfurnished,Apartment,No,503659.0
+2262.993351418505,,2006,Gurugram,Main Road,Furnished,Apartment,No,626841.0
+2557.6548662278365,5.0,1997,Gurugram,Residential Lane,Furnished,Independent House,No,739390.0
+2514.1566563123793,6.0,2016,Noida,Residential Lane,Semi-Furnished,Apartment,No,664703.0
+1930.6652890094294,5.0,1994,Prayagraj,Gated Society,Semi-Furnished,Apartment,No,544813.0
+2014.8574999733617,6.0,2015,Indore,Corner Plot,Semi-Furnished,Independent House,No,593006.0
+2215.7282271950894,3.0,2016,Noida,Gated Society,Semi-Furnished,Independent House,No,673675.0
+2924.318959777909,3.0,1996,Noida,Gated Society,Semi-Furnished,Apartment,No,702685.0
+2471.7166024555063,3.0,1998,Jaipur,Gated Society,,Independent House,No,610801.0
+2498.9800850269376,7.0,2023,Noida,Main Road,Semi-Furnished,Duplex,No,771345.0
+2644.0112186460965,2.0,2024,Lucknow,Gated Society,Furnished,Apartment,No,628098.0
+2117.269080045992,3.0,2013,Kanpur,Main Road,Semi-Furnished,Apartment,No,516228.0
+3025.417884848871,7.0,2004,Gurugram,Gated Society,Semi-Furnished,Independent House,No,876479.0
+2588.9664256568103,5.0,1999,Gurugram,Gated Society,Furnished,Duplex,No,802079.0
+2023.1072751747201,3.0,2013,Gurugram,Gated Society,Unfurnished,Apartment,No,538241.0
+1876.1800550862622,,2004,Indore,Highway Facing,Furnished,Duplex,No,532480.0
+2703.980221086365,4.0,2007,Lucknow,Gated Society,Furnished,Duplex,No,749753.0
+1797.0236948083095,6.0,1985,Prayagraj,Gated Society,Unfurnished,Apartment,No,454562.0
+2143.4357102751615,3.0,2001,Jaipur,Main Road,,Duplex,No,600736.0
+2808.039263126891,4.0,2015,Prayagraj,Gated Society,Semi-Furnished,Apartment,No,679814.0
+2388.335270871701,2.0,2017,Indore,Gated Society,Unfurnished,Independent House,No,569691.0
+2510.421643341296,6.0,2022,Kanpur,Highway Facing,Unfurnished,Villa,No,722076.0
+2036.3400731520044,4.0,1985,Kanpur,Main Road,Furnished,Independent House,Yes,597304.0
+2844.3692897853807,4.0,2013,Delhi,Main Road,Semi-Furnished,Apartment,No,773697.0
+1546.3323029404623,7.0,1994,Delhi,Highway Facing,Semi-Furnished,Duplex,No,591557.0
+2249.284487960185,5.0,2020,Indore,Residential Lane,Semi-Furnished,Independent House,No,581606.0
+2051.1700595851466,,1999,Gurugram,Highway Facing,Furnished,Duplex,Yes,728523.0
+,6.0,1988,Lucknow,Highway Facing,Unfurnished,Independent House,No,477505.0
+1744.089555523743,7.0,2002,Prayagraj,Corner Plot,Unfurnished,Independent House,No,500679.0
+1902.8227992743814,2.0,2020,Kanpur,Main Road,Semi-Furnished,Independent House,No,510752.0
+,,1993,Jaipur,Residential Lane,Furnished,Apartment,No,606210.0
+2297.0812018895094,2.0,2010,Lucknow,Residential Lane,,Duplex,No,573252.0
+2765.8610624770463,4.0,2020,Jaipur,Residential Lane,Furnished,Apartment,Yes,708111.0
+2155.8575245858497,6.0,2001,Prayagraj,Highway Facing,Semi-Furnished,Independent House,Yes,627133.0
+1893.3795182456915,6.0,2009,Gurugram,Gated Society,Semi-Furnished,Apartment,No,571752.0
+3139.7005033717874,4.0,2023,Kanpur,Highway Facing,Semi-Furnished,Apartment,No,691921.0
+2293.0182275545,5.0,2024,Lucknow,Highway Facing,Semi-Furnished,Apartment,No,585872.0
+2839.0579811808943,6.0,1986,Lucknow,Highway Facing,Semi-Furnished,Apartment,No,616503.0
+3129.300348732083,5.0,1987,Noida,Corner Plot,Semi-Furnished,Independent House,Yes,825744.0
+2056.7257909337027,7.0,2020,Prayagraj,Main Road,Furnished,Apartment,No,620294.0
+2887.0273529301153,5.0,2001,Indore,Corner Plot,Semi-Furnished,Apartment,No,650663.0
+,7.0,2005,Kanpur,Residential Lane,Unfurnished,Duplex,Yes,568631.0
+2285.485031908615,5.0,2018,Lucknow,Main Road,Furnished,Apartment,Yes,690971.0
+1354.951542730374,2.0,1993,Gurugram,Corner Plot,Furnished,Duplex,No,448660.0
+2400.915546161984,5.0,2021,Lucknow,Main Road,Furnished,Villa,No,781802.0
+2705.492065643273,7.0,1998,Indore,Corner Plot,Unfurnished,Apartment,No,624964.0
+2591.7493192282327,3.0,2009,Delhi,Corner Plot,Semi-Furnished,Apartment,No,660279.0
+2357.804585769778,7.0,2009,Noida,Gated Society,Furnished,Apartment,No,705924.0
+2231.157458693409,5.0,1997,Lucknow,Residential Lane,Furnished,Duplex,No,626943.0
+1288.961924155867,4.0,1989,Noida,Main Road,Furnished,Duplex,No,506229.0
+2281.7671014611615,2.0,2007,Gurugram,Gated Society,Furnished,Apartment,Yes,645451.0
+2366.3473428980683,5.0,2017,Jaipur,Main Road,Furnished,Apartment,No,618440.0
+2469.849921782493,7.0,2023,Prayagraj,Corner Plot,Semi-Furnished,Independent House,No,664271.0
+2409.197191711154,7.0,1998,Prayagraj,Gated Society,Furnished,Apartment,Yes,637727.0
+1984.6393565186074,6.0,1994,Indore,Gated Society,Furnished,Apartment,No,556562.0
+5505.7722337879095,5.0,1995,Lucknow,Gated Society,Semi-Furnished,Apartment,No,1284263.9215263983
+2842.5197469992754,4.0,2013,Kanpur,Residential Lane,Unfurnished,Duplex,No,651321.0
+2828.2795499960935,5.0,2013,Noida,Residential Lane,Furnished,Villa,No,817116.0
+2189.9080385027414,4.0,2006,Jaipur,Main Road,Furnished,Independent House,No,638196.0
+2452.984678616514,2.0,2007,Prayagraj,Main Road,Semi-Furnished,Independent House,No,565138.0
+2132.342342153699,2.0,1989,Indore,Residential Lane,Semi-Furnished,Duplex,No,506117.0
+1864.010559637276,3.0,1989,Kanpur,Residential Lane,Furnished,Apartment,No,440623.0
+2533.92210543099,3.0,1999,Delhi,Corner Plot,Semi-Furnished,Villa,Yes,812307.0
+2450.7382746448843,7.0,1994,Lucknow,Highway Facing,Unfurnished,Independent House,No,667703.0
+3040.6576345268923,5.0,2018,Jaipur,Main Road,Unfurnished,Apartment,Yes,746659.0
+1625.3549432884315,5.0,2009,Lucknow,Corner Plot,Furnished,Apartment,Yes,469769.0
+2369.0736837950053,4.0,2016,Jaipur,Main Road,Furnished,Independent House,No,675517.0
+1517.274550864738,7.0,1992,Kanpur,Corner Plot,Furnished,Apartment,No,458809.0
+1744.3454770677495,5.0,2013,Noida,Gated Society,Semi-Furnished,Apartment,No,558550.0
+2192.6384613908285,5.0,1997,Prayagraj,Gated Society,Semi-Furnished,Independent House,No,600130.0
+2289.4684994486424,2.0,2021,Noida,Residential Lane,Furnished,Apartment,Yes,597091.0
+2085.037208492686,3.0,2018,Noida,Gated Society,Semi-Furnished,Independent House,Yes,644197.0
+,6.0,1993,Kanpur,Residential Lane,Unfurnished,Apartment,No,418266.0
+1768.305927804768,3.0,2004,Gurugram,Highway Facing,Unfurnished,Apartment,No,464564.0
+3149.8301181783727,7.0,2019,Kanpur,Gated Society,Furnished,Apartment,Yes,837376.0
+1971.0932984984227,2.0,1991,Kanpur,Highway Facing,Furnished,Independent House,No,461943.0
+3223.723578480017,7.0,2008,Noida,Highway Facing,Furnished,Villa,No,981429.0
+1749.9906141177312,7.0,2008,Kanpur,Residential Lane,Semi-Furnished,Villa,No,592138.0
+700.0,5.0,2014,Jaipur,Main Road,Furnished,Apartment,No,340017.0
+3032.397358783172,4.0,2017,Lucknow,Corner Plot,Unfurnished,Apartment,No,677986.0
+2831.0751316053834,4.0,2023,Indore,Gated Society,Furnished,Apartment,No,708317.0
+2277.487435801162,6.0,2003,Kanpur,Residential Lane,Unfurnished,Villa,No,605316.0
+2482.480058613344,3.0,1989,Noida,Corner Plot,Furnished,Duplex,No,660858.0
+2254.9480491463255,5.0,1990,Kanpur,Corner Plot,Furnished,Apartment,Yes,579518.0
+2170.440520066981,6.0,2014,Noida,Corner Plot,Furnished,Apartment,No,647913.0
+1611.912173326313,2.0,1997,Delhi,Gated Society,Unfurnished,Apartment,No,417087.0
+2779.1815881584585,6.0,1988,Gurugram,Residential Lane,Semi-Furnished,Independent House,No,768052.0
+2837.885184909118,7.0,2021,Noida,Gated Society,Semi-Furnished,Apartment,No,779435.0
+1466.7634791404898,2.0,2005,Delhi,Gated Society,Furnished,Apartment,No,530484.0
+1795.9746327610728,7.0,2017,Prayagraj,Gated Society,Unfurnished,Independent House,No,543491.0
+2297.042855402474,2.0,2018,Kanpur,Residential Lane,Semi-Furnished,Apartment,Yes,523061.0
+1953.3908795203647,4.0,2023,Indore,Corner Plot,Semi-Furnished,Duplex,No,606991.0
+2192.518441055073,6.0,2004,Lucknow,Corner Plot,Semi-Furnished,Apartment,No,584486.0
+2001.7396276874722,2.0,2024,Noida,Main Road,Furnished,Apartment,No,564119.0
+2685.7103774309376,2.0,2019,Lucknow,Main Road,Semi-Furnished,Apartment,Yes,639627.0
+1453.4283721175839,5.0,1994,Lucknow,Corner Plot,Unfurnished,Apartment,Yes,398487.0
+2777.30979782319,7.0,2024,Lucknow,Corner Plot,Semi-Furnished,Apartment,No,684666.0
+1338.8804698344804,4.0,2024,Lucknow,Main Road,Furnished,Apartment,No,454958.0
+2629.9896212221015,6.0,1988,Kanpur,Highway Facing,Unfurnished,Villa,No,699816.0
+,6.0,2005,Noida,Corner Plot,Unfurnished,Duplex,No,697713.0
+1725.9437920912974,6.0,2009,Lucknow,Main Road,Unfurnished,Apartment,Yes,507814.0
+2361.3666756030466,5.0,2013,Kanpur,Residential Lane,Furnished,Villa,No,696897.0
+1469.6349174273514,3.0,2006,Lucknow,Residential Lane,Furnished,Apartment,No,406431.0
+2333.9978750040555,4.0,2018,Jaipur,Residential Lane,Semi-Furnished,Independent House,No,599056.0
+1364.8530808193927,6.0,1995,Gurugram,Highway Facing,Furnished,Independent House,No,544063.0
+2025.334740646944,5.0,2023,Lucknow,Corner Plot,Unfurnished,Apartment,Yes,534602.0
+2076.6596626833366,3.0,2009,Jaipur,Gated Society,Furnished,Apartment,Yes,574704.0
+2482.649317312403,5.0,2001,Gurugram,Corner Plot,Semi-Furnished,Apartment,No,646509.0
+2349.983786441464,4.0,2011,Kanpur,Corner Plot,Semi-Furnished,Apartment,No,557104.0
+2919.1683459179903,4.0,2004,Indore,Residential Lane,Unfurnished,Apartment,Yes,636259.0
+2497.4780723647405,5.0,2004,Kanpur,Main Road,Furnished,Villa,No,751072.0
+2562.6593224028234,7.0,2022,Lucknow,Main Road,Furnished,Apartment,Yes,731122.0
+1163.1399713883854,4.0,2019,Kanpur,Main Road,Furnished,Duplex,Yes,477632.0
+2435.572129360423,7.0,2006,Jaipur,Gated Society,Unfurnished,Apartment,No,648987.0
+1305.6938995228957,7.0,2005,Prayagraj,Corner Plot,Furnished,Independent House,No,464099.0
+2299.8727652718344,2.0,1988,Noida,Main Road,Furnished,Independent House,No,638942.0
+1583.7675370486108,4.0,2010,Kanpur,Gated Society,Semi-Furnished,Independent House,Yes,519099.0
+1642.0696175576002,5.0,2012,Lucknow,Gated Society,Unfurnished,Apartment,Yes,506464.0
+2085.8029208596918,,1985,Kanpur,Main Road,Furnished,Apartment,No,428945.0
+2643.6102971745495,4.0,1985,Prayagraj,Main Road,Semi-Furnished,Independent House,No,620559.0
+1491.6289357651003,2.0,1997,Delhi,Main Road,Furnished,Apartment,No,412927.0
+2029.935007622575,6.0,1993,Delhi,Main Road,Unfurnished,Independent House,No,610049.0
+2307.4564063934595,6.0,1995,Gurugram,Gated Society,Unfurnished,Apartment,Yes,679206.0
+3014.3124305480387,6.0,1996,Delhi,Gated Society,Semi-Furnished,Duplex,No,857208.0
+2578.3248299528595,7.0,2007,Jaipur,Main Road,Semi-Furnished,Independent House,No,722452.0
+2052.3081436517923,5.0,2002,Jaipur,Corner Plot,Semi-Furnished,Duplex,Yes,606174.0
+1279.0556548947673,2.0,2023,Prayagraj,Main Road,Semi-Furnished,Duplex,No,392299.0
+2230.566557998988,4.0,1993,Lucknow,Highway Facing,Semi-Furnished,Apartment,No,554545.0
+1570.950585973636,2.0,1996,Delhi,Gated Society,Semi-Furnished,Duplex,No,540125.0
+1886.4197663943305,2.0,2007,Kanpur,Corner Plot,Semi-Furnished,Duplex,No,501488.0
+6170.583005612142,2.0,2022,Lucknow,Corner Plot,Unfurnished,Villa,No,1265986.6839782214
+1199.380639234402,3.0,2020,Indore,Residential Lane,Furnished,Apartment,No,340411.0
+1669.5776599635692,6.0,1994,Lucknow,Highway Facing,Furnished,Apartment,No,462381.0
+1274.1089942784774,7.0,1989,Indore,Corner Plot,Semi-Furnished,Independent House,No,420434.0
+2215.373300384453,6.0,1988,Kanpur,Highway Facing,Semi-Furnished,Apartment,Yes,562495.0
+1207.920218022002,6.0,2021,Prayagraj,Highway Facing,Unfurnished,Independent House,No,398436.0
+1353.1834143996741,7.0,1988,Delhi,Main Road,Semi-Furnished,Apartment,No,461020.0
+2561.0646665093004,4.0,2018,Gurugram,Residential Lane,Furnished,Apartment,No,664358.0
+1111.3851042933168,5.0,2008,Prayagraj,Residential Lane,Semi-Furnished,Apartment,No,329712.0
+2805.5277992492142,3.0,2003,Prayagraj,Corner Plot,Unfurnished,Independent House,Yes,688445.0
+3115.4421396715156,7.0,1996,Kanpur,Highway Facing,Semi-Furnished,Apartment,Yes,774294.0
+2001.0950972728886,3.0,1996,Gurugram,Highway Facing,Semi-Furnished,Apartment,No,544019.0
+2171.389171348092,3.0,2020,Delhi,Highway Facing,Semi-Furnished,Independent House,No,672398.0
+2780.8312449863283,7.0,2011,Gurugram,Corner Plot,Unfurnished,Independent House,No,775968.0
+1637.224728621186,7.0,1987,Prayagraj,Gated Society,Unfurnished,Apartment,No,423201.0
+3276.3850022979027,4.0,1987,Noida,Gated Society,Semi-Furnished,Villa,No,879204.0
+1708.1075480285285,2.0,2014,Gurugram,Residential Lane,Semi-Furnished,Villa,Yes,595748.0
+2598.8026827663984,2.0,1999,Indore,Gated Society,Unfurnished,Villa,Yes,716676.0
+2392.0448971715214,2.0,2018,Indore,Corner Plot,Semi-Furnished,Apartment,Yes,583847.0
+1764.1690434500213,5.0,1997,Noida,Gated Society,Unfurnished,Independent House,No,542807.0
+1945.202074386542,3.0,2000,Noida,Residential Lane,Semi-Furnished,Independent House,No,525186.0
+2434.572700405829,4.0,1992,Indore,Highway Facing,Furnished,Independent House,No,607920.0
+2294.6667547844936,,1997,Prayagraj,Highway Facing,Semi-Furnished,Apartment,No,581487.0
+2204.380355456032,7.0,1994,Indore,Corner Plot,Semi-Furnished,Independent House,No,627455.0
+1339.2976469294017,6.0,2008,Kanpur,Corner Plot,Furnished,Villa,No,536364.0
+2185.934128294403,7.0,2018,Noida,Highway Facing,Furnished,Apartment,Yes,657825.0
+2588.749586122554,7.0,2022,Indore,Residential Lane,Semi-Furnished,Apartment,No,669520.0
+2301.6954493109374,3.0,1988,Jaipur,Highway Facing,Semi-Furnished,Duplex,No,552552.0
+2414.755667460889,6.0,2001,Noida,Gated Society,Semi-Furnished,Independent House,No,712198.0
+2487.2340246864055,6.0,2021,Lucknow,Highway Facing,Unfurnished,Independent House,No,640407.0
+1860.2914575111074,4.0,2003,Noida,Main Road,Semi-Furnished,Duplex,No,575363.0
+,3.0,1998,Delhi,Corner Plot,Unfurnished,Apartment,No,277504.0
+1009.4071623292741,3.0,2000,Kanpur,Highway Facing,Semi-Furnished,Independent House,No,339788.0
+2556.4754984491433,6.0,2018,Indore,Corner Plot,Semi-Furnished,Apartment,No,651971.0
+1545.8234589229696,7.0,1985,Lucknow,Highway Facing,Semi-Furnished,Apartment,No,457816.0
+2222.5055464676466,5.0,1994,Prayagraj,Residential Lane,Furnished,Apartment,Yes,538612.0
+2080.080266990979,7.0,2001,Lucknow,Gated Society,Semi-Furnished,Duplex,No,604316.0
+3309.8493801082814,5.0,2012,Delhi,Corner Plot,Unfurnished,Apartment,No,806467.0
+2069.2676814206975,7.0,1991,Prayagraj,Main Road,Unfurnished,Independent House,Yes,589328.0
+1518.4911083903544,4.0,2020,Lucknow,Highway Facing,Furnished,Duplex,No,486913.0
+2568.620943502536,6.0,2006,Indore,Highway Facing,Semi-Furnished,Duplex,Yes,735937.0
+1859.0361969273072,5.0,2007,Lucknow,Residential Lane,Unfurnished,Apartment,No,487759.0
+3369.539573935265,4.0,1999,Kanpur,Main Road,Furnished,Independent House,No,804911.0
+2658.0946307285644,2.0,1994,Gurugram,Highway Facing,Unfurnished,Independent House,No,635589.0
+2817.5751745535945,5.0,2022,Lucknow,Main Road,Unfurnished,Independent House,No,722279.0
+1601.0059361187075,3.0,2022,Jaipur,Gated Society,Unfurnished,Duplex,No,500176.0
+2560.059789599404,7.0,2002,Kanpur,Gated Society,Semi-Furnished,Independent House,No,707935.0
+2168.3156199564723,6.0,2017,Gurugram,Gated Society,Semi-Furnished,Apartment,Yes,712315.0
+1781.0714865715208,5.0,2019,Indore,Highway Facing,Unfurnished,Independent House,No,507771.0
+1966.922973703583,4.0,2007,Kanpur,Residential Lane,Unfurnished,Apartment,Yes,436734.0
+2434.23796340617,6.0,1992,Lucknow,Main Road,Semi-Furnished,Villa,No,715307.0
+2368.307918909843,6.0,1994,Lucknow,Corner Plot,Furnished,Independent House,No,669879.0
+1817.3807421834888,3.0,1992,Kanpur,Gated Society,Furnished,Apartment,No,440413.0
+4122.732784280055,2.0,1987,Prayagraj,Highway Facing,Furnished,Apartment,No,783551.0
+2630.5604406058405,6.0,2013,Gurugram,Residential Lane,Semi-Furnished,Apartment,No,663785.0
+2207.8501873100386,4.0,1989,Delhi,Residential Lane,Semi-Furnished,Apartment,Yes,581842.0
+3125.9505743281475,4.0,2005,Noida,Highway Facing,Furnished,Apartment,No,742183.0
+2095.9837850726317,5.0,2007,Jaipur,Residential Lane,Furnished,Independent House,No,608667.0
+1897.103342367469,7.0,2012,Gurugram,Corner Plot,Furnished,Duplex,No,665807.0
+1703.161082536651,4.0,2024,Lucknow,Residential Lane,Unfurnished,Apartment,Yes,455563.0
+2234.748575156084,2.0,2007,Lucknow,Gated Society,Furnished,Apartment,Yes,611642.0
+2579.6302402091496,6.0,1994,Jaipur,Gated Society,Furnished,Apartment,Yes,662883.0
+2869.5554633633965,,1997,Noida,Gated Society,Semi-Furnished,Villa,No,875090.0
+1946.8551291291724,4.0,2020,Indore,Gated Society,Semi-Furnished,Apartment,No,504996.0
+1490.5076032961326,3.0,1994,Noida,Main Road,Furnished,Independent House,Yes,491501.0
+967.6294174691388,5.0,2009,Prayagraj,Main Road,Semi-Furnished,Independent House,Yes,396485.0
+2533.6976825249003,3.0,2024,Jaipur,Highway Facing,Unfurnished,Apartment,Yes,600368.0
+2087.29191452424,2.0,2013,Kanpur,Corner Plot,Unfurnished,Duplex,Yes,543691.0
+2782.0138758191492,6.0,1985,Noida,Corner Plot,Unfurnished,Independent House,No,719639.0
+2038.3181787846997,5.0,2019,Noida,Main Road,Unfurnished,Apartment,Yes,592208.0
+2625.7723038906506,4.0,1990,Delhi,Highway Facing,Semi-Furnished,Apartment,No,632613.0
+1629.676946713782,7.0,2019,Indore,Highway Facing,Unfurnished,Villa,No,580074.0
+2779.7707718104384,3.0,2006,Prayagraj,Highway Facing,Unfurnished,Duplex,No,659643.0
+,5.0,2017,Kanpur,Gated Society,Furnished,Apartment,No,478874.0
+1362.70244758016,2.0,2012,Kanpur,Highway Facing,Semi-Furnished,Apartment,No,348115.0
+2880.6646261162646,4.0,1986,Jaipur,Corner Plot,Unfurnished,Villa,Yes,735024.0
+1892.552899664901,4.0,2013,Prayagraj,Residential Lane,Unfurnished,Duplex,Yes,531981.0
+,3.0,2001,Noida,Gated Society,Unfurnished,Independent House,Yes,623888.0
+2387.62002239184,2.0,2011,Jaipur,Highway Facing,Semi-Furnished,Independent House,No,557996.0
+2608.5124789828083,3.0,2022,Gurugram,Highway Facing,Furnished,Duplex,No,773899.0
+1899.325953477004,5.0,2003,Jaipur,Residential Lane,Furnished,Apartment,No,496189.0
+2854.4512684826423,7.0,2020,Noida,Gated Society,Furnished,Apartment,Yes,866047.0
+3385.4330115048397,4.0,2006,Prayagraj,Highway Facing,Unfurnished,Independent House,No,722182.0
+1923.118420670243,2.0,1988,Delhi,Corner Plot,Unfurnished,Apartment,No,462812.0
+2616.8479678610565,7.0,2022,Noida,Highway Facing,Semi-Furnished,Apartment,Yes,774097.0
+2374.0971796347476,5.0,1999,Gurugram,Main Road,Semi-Furnished,Duplex,No,704351.0
+2345.118435590664,2.0,2004,Jaipur,Main Road,Unfurnished,Apartment,Yes,511282.0
+1664.7865518782737,7.0,2017,Noida,Residential Lane,Unfurnished,Apartment,No,465668.0
+1194.8891052708555,7.0,1987,Delhi,Highway Facing,Semi-Furnished,Apartment,No,441893.0
+2575.8309460460882,7.0,2009,Lucknow,Corner Plot,,Duplex,No,693482.0
+2749.6313411818646,4.0,2022,Lucknow,Residential Lane,Semi-Furnished,Duplex,No,698466.0
+1936.5219184510354,2.0,1997,Indore,Gated Society,Semi-Furnished,Apartment,No,423451.0
+1825.4769083062852,4.0,1998,Delhi,Main Road,Unfurnished,Apartment,Yes,526554.0
+3018.2498696120465,5.0,2005,Gurugram,Gated Society,Unfurnished,Apartment,No,751820.0
+2142.731715176513,3.0,2007,Prayagraj,Residential Lane,Unfurnished,Villa,No,573527.0
+2501.8861094245503,6.0,2020,Delhi,Residential Lane,Furnished,Apartment,No,716750.0
+2550.843205991756,,2019,Delhi,Gated Society,Semi-Furnished,Villa,No,881591.0
+2431.051969748513,2.0,2006,Jaipur,Gated Society,Semi-Furnished,Independent House,No,627913.0
+2077.7874353924044,6.0,2001,Prayagraj,Residential Lane,Semi-Furnished,Villa,No,575031.0
+2405.85299926463,7.0,2001,Indore,Residential Lane,Unfurnished,Apartment,No,532360.0
+2815.3848911641194,3.0,1993,Gurugram,Highway Facing,Furnished,Independent House,Yes,793980.0
+2342.1870530957926,2.0,2017,Gurugram,Highway Facing,Semi-Furnished,Independent House,No,632082.0
+2200.24502180315,4.0,1997,Noida,Gated Society,Semi-Furnished,Apartment,No,560495.0
+1691.016455667227,6.0,2023,Noida,Main Road,Furnished,Apartment,Yes,609180.0
+2127.352146964471,2.0,2023,Delhi,Main Road,Unfurnished,Independent House,No,614305.0
+2715.565132103882,4.0,2016,Indore,Main Road,Semi-Furnished,Independent House,No,684181.0
+2076.3415733240136,7.0,2000,Lucknow,Highway Facing,Furnished,Independent House,Yes,684000.0
+2932.4663337170045,2.0,1999,Prayagraj,Main Road,Unfurnished,Duplex,No,648234.0
+2048.3637938935235,,2024,Lucknow,Corner Plot,Semi-Furnished,Apartment,No,505238.0
+2860.043426034774,5.0,2013,Prayagraj,Highway Facing,Furnished,Apartment,No,664154.0
+1856.6100356577267,7.0,1988,Lucknow,Highway Facing,,Independent House,No,535068.0
+2085.0752146267923,5.0,2015,Prayagraj,Main Road,Semi-Furnished,Apartment,No,564296.0
+2863.603564930226,7.0,2023,Lucknow,Main Road,Furnished,Apartment,No,808151.0
+1759.4605636752603,5.0,1993,Kanpur,Gated Society,Furnished,Apartment,No,514018.0
+1506.092991788404,3.0,2020,Prayagraj,Residential Lane,Furnished,Apartment,No,428913.0
+1757.218434211128,4.0,2024,Noida,Corner Plot,Semi-Furnished,Independent House,No,588997.0
+3342.5589975751836,3.0,1996,Jaipur,Residential Lane,Unfurnished,Apartment,No,690644.0
+3096.8672774806605,4.0,2022,Prayagraj,Main Road,Semi-Furnished,Villa,No,863792.0
+1229.2937887203366,4.0,2020,Noida,Gated Society,Unfurnished,Villa,No,530984.0
+1816.7754998637338,5.0,2021,Delhi,Corner Plot,,Independent House,No,656896.0
+1891.11613072901,4.0,1999,Indore,Residential Lane,Unfurnished,Apartment,No,387854.0
+2237.394999169642,6.0,1991,Kanpur,Residential Lane,Unfurnished,Apartment,No,467369.0
+1810.988640650221,4.0,2004,Prayagraj,Highway Facing,,Duplex,No,475835.0
+2146.4647497355245,2.0,2019,Gurugram,Gated Society,Unfurnished,Independent House,Yes,634895.0
+2794.971700220056,4.0,2006,Kanpur,Residential Lane,Semi-Furnished,Apartment,Yes,614875.0
+2219.3196684602553,3.0,2019,Prayagraj,Gated Society,Semi-Furnished,Apartment,No,520116.0
+2306.4631695894677,4.0,1986,Gurugram,Main Road,Furnished,Independent House,No,646715.0
+2402.207111145282,4.0,1989,Lucknow,Residential Lane,Semi-Furnished,Villa,No,606197.0
+2580.4954020085506,4.0,2016,Noida,Highway Facing,Semi-Furnished,Apartment,No,672642.0
+3279.422954791937,2.0,1994,Delhi,Corner Plot,Semi-Furnished,Apartment,No,742963.0
+2251.1939298966954,2.0,2013,Noida,Corner Plot,Semi-Furnished,Apartment,No,539797.0
+2101.4676332851145,,2004,Gurugram,Corner Plot,Semi-Furnished,Apartment,No,592040.0
+,7.0,1986,Noida,Highway Facing,Semi-Furnished,Apartment,No,590573.0
+1755.910529191712,5.0,2000,Gurugram,Gated Society,Unfurnished,Independent House,No,563382.0
+2867.0515417675265,2.0,2019,Prayagraj,Residential Lane,Semi-Furnished,Independent House,Yes,669607.0
+2520.191874464032,6.0,2014,Lucknow,Gated Society,Unfurnished,Villa,Yes,794063.0
+2086.777313015813,3.0,1991,Noida,Highway Facing,Semi-Furnished,Apartment,Yes,523582.0
+1263.7827036559938,4.0,1992,Indore,Corner Plot,Unfurnished,Apartment,Yes,334950.0
+1455.145970060485,5.0,2021,Lucknow,Residential Lane,Furnished,Duplex,Yes,528270.0
+1145.0452197229142,5.0,2016,Indore,Residential Lane,Semi-Furnished,Apartment,Yes,380806.0
+1415.4915927452257,7.0,2007,Jaipur,Residential Lane,Unfurnished,Apartment,Yes,454653.0
+1547.7766990783884,6.0,2009,Gurugram,Corner Plot,Unfurnished,Duplex,No,507405.0
+9022.27560839814,6.0,2001,Indore,Corner Plot,Furnished,Independent House,No,1396460.4482283979
+3358.209153941669,5.0,2022,Jaipur,Main Road,Unfurnished,Apartment,No,758201.0
+1910.610705548881,2.0,2016,Prayagraj,Gated Society,Unfurnished,Apartment,Yes,436953.0
+3247.275124265154,3.0,1998,Lucknow,Corner Plot,Semi-Furnished,Apartment,No,714977.0
+1709.2210353963542,7.0,2012,Gurugram,Corner Plot,Semi-Furnished,Apartment,Yes,597697.0
+2317.399160603896,7.0,1992,Kanpur,Main Road,Unfurnished,Apartment,No,566849.0
+2881.0308673555373,6.0,1989,Delhi,Main Road,Furnished,Independent House,Yes,840400.0
+3591.260478004552,5.0,1997,Noida,Residential Lane,Furnished,Apartment,No,843466.0
+1777.918449960579,2.0,1999,Indore,Residential Lane,Furnished,Duplex,Yes,498850.0
+2278.1507350911897,4.0,2010,Prayagraj,Gated Society,Semi-Furnished,Villa,No,686412.0
+2175.391250580571,3.0,2001,Prayagraj,Residential Lane,Semi-Furnished,Villa,No,560119.0
+,4.0,1999,Noida,Corner Plot,Semi-Furnished,Apartment,No,477283.0
+2230.9849577466666,5.0,1993,Delhi,Corner Plot,Furnished,Apartment,No,622559.0
+1886.5918894686827,2.0,1992,Kanpur,Corner Plot,Semi-Furnished,Villa,No,525318.0
+2986.014360203067,4.0,2015,Indore,Residential Lane,Semi-Furnished,Independent House,No,699413.0
+2103.4398299754316,3.0,2022,Indore,Highway Facing,Semi-Furnished,Villa,Yes,670455.0
+1813.4995912480485,2.0,2005,Jaipur,Highway Facing,Semi-Furnished,Independent House,No,447745.0
+1597.5115984879772,5.0,1986,Prayagraj,Highway Facing,Semi-Furnished,Apartment,No,392781.0
+2061.4669306568,6.0,2016,Lucknow,Corner Plot,Unfurnished,Apartment,No,538148.0
+1867.8106557169237,4.0,2012,Noida,Main Road,Unfurnished,Apartment,No,495874.0
+2552.263887360453,5.0,2011,Indore,Corner Plot,Furnished,Apartment,Yes,666378.0
+2666.956002302104,4.0,2008,Noida,Main Road,Unfurnished,Villa,No,756358.0
+2675.8592344007016,6.0,1987,Indore,Main Road,Furnished,Apartment,No,654455.0
+1678.0959135463395,,2007,Lucknow,Corner Plot,Unfurnished,Apartment,No,422310.0
+1592.5737973686284,2.0,1986,Noida,Gated Society,Semi-Furnished,Villa,Yes,594695.0
+2393.8777325962837,2.0,2022,Noida,Residential Lane,Furnished,Independent House,No,637432.0
+2833.617271545234,,1989,Gurugram,Corner Plot,Semi-Furnished,Independent House,No,736450.0
+3250.1802587614216,4.0,2024,Delhi,Corner Plot,Furnished,Villa,No,975210.0
+2132.5100865223517,6.0,2021,Prayagraj,Gated Society,Furnished,Duplex,Yes,712933.0
+2583.202000077514,4.0,2014,Lucknow,Corner Plot,Unfurnished,Villa,No,719380.0
+2415.928715456291,6.0,2012,Delhi,Residential Lane,Semi-Furnished,Apartment,No,698296.0
+1972.5169566180957,6.0,1985,Jaipur,Residential Lane,Semi-Furnished,Villa,No,636031.0
+2148.500096193456,6.0,2000,Jaipur,Main Road,Furnished,Apartment,No,608594.0
+2162.4473075483643,7.0,1990,Kanpur,Gated Society,Semi-Furnished,Villa,No,670916.0
+1807.0170071768437,4.0,1990,Noida,Main Road,Semi-Furnished,Independent House,No,549409.0
+2103.319943028405,7.0,1990,Noida,Residential Lane,Furnished,Duplex,No,667946.0
+1958.020398176383,5.0,1999,Gurugram,Corner Plot,Semi-Furnished,Independent House,No,605938.0
+2605.488893118759,3.0,2024,Prayagraj,Main Road,Unfurnished,Duplex,No,621939.0
+3077.8266702675555,7.0,1998,Jaipur,Corner Plot,Semi-Furnished,Apartment,No,725788.0
+2254.4879917578755,3.0,2015,Indore,Highway Facing,Furnished,Apartment,Yes,553496.0
+959.1272308788805,6.0,2000,Noida,Residential Lane,Furnished,Villa,No,488705.0
+1558.5691583773817,7.0,2007,Kanpur,Residential Lane,Furnished,Apartment,No,423257.0
+2201.5457836273677,3.0,2002,Noida,Main Road,Furnished,Independent House,Yes,691496.0
+2075.888813230062,4.0,1995,Indore,Corner Plot,Furnished,Apartment,No,507119.0
+2448.3858754994408,7.0,2019,Lucknow,Highway Facing,Semi-Furnished,Villa,No,751730.0
+914.2348416106656,4.0,1993,Gurugram,Gated Society,Furnished,Apartment,Yes,397161.0
+963.5214122643101,5.0,2018,Indore,Main Road,Unfurnished,Independent House,Yes,426338.0
+1609.2156399678643,2.0,2009,Lucknow,Residential Lane,Furnished,Apartment,No,421346.0
+1606.8046101184018,7.0,1986,Noida,Residential Lane,Furnished,Apartment,No,479516.0
+1149.854151870989,6.0,2010,Delhi,Corner Plot,Furnished,Apartment,No,502703.0
+1666.086241840294,5.0,2023,Noida,Highway Facing,Semi-Furnished,Independent House,Yes,617520.0
+1892.1474483229413,7.0,2024,Prayagraj,Highway Facing,Unfurnished,Apartment,Yes,542070.0
+2549.6138782130283,6.0,2010,Lucknow,Gated Society,Semi-Furnished,Apartment,Yes,686053.0
+1687.3379894490522,6.0,2021,Jaipur,Corner Plot,Semi-Furnished,Independent House,No,524124.0
+1841.9147989468202,,2011,Prayagraj,Corner Plot,Semi-Furnished,Apartment,No,473534.0
+,3.0,1989,Kanpur,Gated Society,Furnished,Villa,No,542238.0
+1488.3993290075682,5.0,1993,Gurugram,Corner Plot,Semi-Furnished,Villa,Yes,585898.0
+2738.132161615419,3.0,1989,Kanpur,Highway Facing,Semi-Furnished,Independent House,Yes,655862.0
+1992.814763553039,3.0,1993,Jaipur,Corner Plot,Unfurnished,Villa,Yes,584193.0
+2691.124628559823,6.0,2015,Prayagraj,Residential Lane,Semi-Furnished,Apartment,No,661336.0
+3046.857419471733,7.0,2023,Gurugram,Main Road,,Apartment,No,866541.0
+2505.5737765679155,5.0,2015,Gurugram,Corner Plot,Furnished,Independent House,No,785730.0
+2563.984200079904,3.0,2008,Gurugram,Residential Lane,,Apartment,No,653198.0
+1646.5518551209832,6.0,1994,Indore,Main Road,Semi-Furnished,Independent House,No,494788.0
+2356.0630630138257,5.0,2011,Noida,Residential Lane,Semi-Furnished,Apartment,No,586710.0
+2857.371369336943,5.0,2023,Delhi,Highway Facing,Semi-Furnished,Apartment,No,765134.0
+2754.094185257359,7.0,1986,Lucknow,Gated Society,Semi-Furnished,Independent House,Yes,744548.0
+1774.8040994362354,7.0,2021,Kanpur,Residential Lane,Unfurnished,Apartment,No,469874.0
+2442.7189334345853,5.0,2006,Indore,Gated Society,Unfurnished,Villa,No,694893.0
+2850.2287159160733,3.0,2022,Indore,Gated Society,Furnished,Apartment,No,718734.0
+2852.704041097532,7.0,2023,Kanpur,Corner Plot,Furnished,Independent House,Yes,842541.0
+1116.4997495196192,5.0,2001,Jaipur,Corner Plot,Semi-Furnished,Apartment,No,360127.0
+3044.331796004152,4.0,1998,Delhi,Gated Society,Semi-Furnished,Apartment,Yes,795355.0
+2843.609290058132,4.0,2004,Delhi,Gated Society,Furnished,Independent House,No,821867.0
+2980.0321951166607,5.0,2011,Jaipur,Main Road,Furnished,Apartment,Yes,738207.0
+2980.19223983142,3.0,2000,Kanpur,Highway Facing,Unfurnished,Apartment,No,550654.0
+1750.256488348428,6.0,2004,Prayagraj,Highway Facing,Semi-Furnished,Independent House,No,474259.0
+1765.9721043840686,5.0,2004,Lucknow,Highway Facing,Semi-Furnished,Independent House,No,514696.0
+1549.9692310185594,5.0,2006,Jaipur,Gated Society,Unfurnished,Apartment,No,445485.0
+2354.0606435756213,3.0,2010,Prayagraj,Corner Plot,Unfurnished,Independent House,No,519673.0
+1787.113885130036,4.0,2010,Gurugram,Residential Lane,Semi-Furnished,Independent House,No,546875.0
+1739.2598124577667,3.0,2012,Indore,Highway Facing,Furnished,Duplex,No,499438.0
+1815.374985694786,4.0,2021,Indore,Main Road,Unfurnished,Villa,Yes,634092.0
+2544.7585113654713,7.0,1995,Delhi,Gated Society,Furnished,Independent House,No,810413.0
+2151.575541953176,7.0,2013,Lucknow,Highway Facing,Semi-Furnished,Duplex,No,652572.0
+1064.2734368283957,6.0,1999,Delhi,Highway Facing,Furnished,Independent House,No,480821.0
+1754.0318762226257,3.0,2022,Delhi,Residential Lane,Semi-Furnished,Apartment,No,550456.0
+1914.0367210291029,2.0,1991,Noida,Highway Facing,Furnished,Apartment,No,469069.0
+1585.2376903406034,2.0,1988,Noida,Corner Plot,Semi-Furnished,Independent House,Yes,473086.0
+2316.915716847718,6.0,2008,Noida,Corner Plot,Furnished,Independent House,No,719731.0
+2087.6375666839895,5.0,2013,Jaipur,Highway Facing,Semi-Furnished,Independent House,Yes,633445.0
+2478.074083009731,5.0,2014,Gurugram,Residential Lane,Semi-Furnished,Villa,Yes,827457.0
+1811.2986300644184,6.0,1985,Noida,Residential Lane,Furnished,Independent House,No,579209.0
+2144.2419590546897,6.0,2002,Prayagraj,Main Road,Unfurnished,Apartment,No,502894.0
+2490.684836417209,2.0,2005,Prayagraj,Main Road,Semi-Furnished,Apartment,Yes,589388.0
+2036.7067317737226,5.0,2002,Gurugram,Residential Lane,Semi-Furnished,Apartment,No,550647.0
+1865.9550617332839,3.0,1995,Noida,Corner Plot,Semi-Furnished,Villa,No,591482.0
+2898.0449610521086,7.0,2009,Prayagraj,Highway Facing,Unfurnished,Independent House,No,714081.0
+1460.7754543404858,2.0,1993,Kanpur,Gated Society,Semi-Furnished,Villa,Yes,518235.0
+1350.5924556583877,3.0,1999,Gurugram,Highway Facing,Furnished,Apartment,No,423088.0
+1903.970097704865,7.0,1997,Gurugram,Residential Lane,Furnished,Independent House,No,627069.0
+3132.6475827959757,2.0,1998,Delhi,Residential Lane,Furnished,Independent House,No,816228.0
+1973.4971470699884,4.0,2000,Indore,Main Road,Furnished,Apartment,No,509604.0
+1299.3172953988305,2.0,2007,Jaipur,Gated Society,Unfurnished,Apartment,No,341830.0
+2737.79855232741,3.0,2012,Gurugram,Main Road,Semi-Furnished,Apartment,No,640702.0
+1644.1709790390976,3.0,1987,Kanpur,Gated Society,Furnished,Apartment,No,412477.0
+2472.909553049824,3.0,1994,Noida,Corner Plot,Furnished,Apartment,No,596088.0
+2849.35250184868,4.0,2023,Kanpur,Gated Society,Furnished,Apartment,Yes,730792.0
+2377.6359769897176,7.0,2003,Jaipur,Corner Plot,Semi-Furnished,Independent House,No,662076.0
+2439.12353550629,6.0,2021,Noida,Highway Facing,Semi-Furnished,Independent House,No,720000.0
+2826.3041258504836,7.0,2000,Gurugram,Corner Plot,,Apartment,No,750199.0
+2479.7112325470757,3.0,2024,Delhi,Main Road,Semi-Furnished,Apartment,Yes,733298.0
+2705.837911274941,7.0,1997,Jaipur,Main Road,Semi-Furnished,Apartment,No,692892.0
+1615.1781366260625,4.0,2024,Jaipur,Residential Lane,Furnished,Independent House,No,498476.0
+2851.31503027893,2.0,2015,Indore,Gated Society,Semi-Furnished,Apartment,Yes,665479.0
+1907.6999967524316,2.0,2012,Delhi,Residential Lane,Furnished,Independent House,No,552965.0
+2746.6613664169085,6.0,1995,Indore,Highway Facing,Furnished,Independent House,No,694051.0
+2328.03270861709,2.0,2008,Kanpur,Main Road,Furnished,Apartment,No,522624.0
+2325.9910785131365,2.0,2000,Gurugram,Highway Facing,Semi-Furnished,Apartment,No,574016.0
+1744.9580501978062,2.0,2018,Indore,Residential Lane,Furnished,Independent House,Yes,494215.0
+1344.2164855251513,2.0,2023,Noida,Main Road,Furnished,Apartment,No,468688.0
+2881.771203542859,5.0,2024,Delhi,Residential Lane,Unfurnished,Apartment,No,720187.0
+3467.001313657634,3.0,1986,Lucknow,Residential Lane,Semi-Furnished,Apartment,No,666830.0
+2391.215885524084,7.0,1993,Gurugram,Highway Facing,Unfurnished,Apartment,Yes,640032.0
+1983.9587919144471,6.0,1994,Delhi,Corner Plot,Semi-Furnished,Independent House,No,607180.0
+2297.740744766609,6.0,2007,Noida,Highway Facing,Unfurnished,Apartment,No,602865.0
+1955.3081093981343,2.0,1986,Noida,Corner Plot,Furnished,Independent House,No,517095.0
+1822.0254079972947,7.0,2004,Gurugram,Highway Facing,Furnished,Independent House,No,602535.0
+2466.341661626866,5.0,2019,Delhi,Highway Facing,Unfurnished,Apartment,No,665149.0
+1926.687386185112,7.0,2024,Noida,Corner Plot,Semi-Furnished,Independent House,No,643117.0
+2629.0693032306003,4.0,1994,Delhi,Residential Lane,Unfurnished,Independent House,No,673346.0
+2203.948156799368,4.0,2010,Kanpur,Residential Lane,Furnished,Apartment,Yes,525154.0
+2192.105043389718,6.0,2023,Indore,Highway Facing,Unfurnished,Apartment,No,547437.0
+2766.2016148790963,7.0,1988,Gurugram,Gated Society,Furnished,Independent House,No,832818.0
+2855.4391234088857,5.0,2007,Gurugram,Residential Lane,Semi-Furnished,Apartment,Yes,737272.0
+2250.1054766333673,2.0,2019,Indore,Highway Facing,Semi-Furnished,Apartment,No,540137.0
+2460.178010528267,6.0,2015,Lucknow,Corner Plot,Furnished,Apartment,Yes,698704.0
+2239.998545071808,5.0,1992,Kanpur,Gated Society,Furnished,Villa,No,695371.0
+,7.0,1997,Kanpur,Corner Plot,Semi-Furnished,Apartment,No,446111.0
+2122.0816180538677,6.0,2009,Indore,Highway Facing,Furnished,Apartment,Yes,579905.0
+2747.5698327011164,6.0,2004,Prayagraj,Highway Facing,Unfurnished,Duplex,No,708820.0
+1736.6263797483143,3.0,1986,Jaipur,Residential Lane,Semi-Furnished,Apartment,No,394250.0
+1939.595832253448,4.0,2021,Prayagraj,Residential Lane,Furnished,Apartment,Yes,537781.0
+1806.9256276552626,7.0,2017,Delhi,Main Road,Semi-Furnished,Apartment,No,619430.0
+2153.809972156605,4.0,2016,Noida,Main Road,Semi-Furnished,Duplex,No,651173.0
+2058.1058821543356,3.0,2008,Prayagraj,Residential Lane,Semi-Furnished,Independent House,Yes,528851.0
+2728.386177395557,2.0,1999,Kanpur,Highway Facing,Furnished,Independent House,No,640946.0
+2555.9971175422684,7.0,2006,Lucknow,Main Road,Unfurnished,Apartment,No,596022.0
+1663.5486849969625,4.0,1996,Indore,Highway Facing,Furnished,Duplex,No,524302.0
+1463.4610454549352,7.0,2019,Prayagraj,Highway Facing,Unfurnished,Independent House,No,468898.0
+1802.7521139903622,7.0,2002,Delhi,Main Road,Unfurnished,Duplex,No,627680.0
+1658.913345270048,2.0,2018,Prayagraj,Main Road,Unfurnished,Independent House,No,442639.0
+2522.3911902160307,5.0,2024,Lucknow,Main Road,Unfurnished,Independent House,Yes,690207.0
+2229.437538844475,5.0,1999,Prayagraj,Corner Plot,Unfurnished,Apartment,No,499272.0
+3103.11331827472,3.0,2001,Kanpur,Main Road,Semi-Furnished,Apartment,No,672526.0
+1728.9259694249406,3.0,1990,Jaipur,Residential Lane,,Apartment,No,417965.0
+2638.347725047251,4.0,1989,Jaipur,Residential Lane,Furnished,Duplex,Yes,709616.0
+2923.128904078077,3.0,2019,Jaipur,Gated Society,Furnished,Duplex,No,776584.0
+2850.0401011279787,2.0,1985,Lucknow,Residential Lane,Furnished,Independent House,No,646664.0
+1956.297819324161,2.0,2017,Jaipur,Residential Lane,Semi-Furnished,Duplex,Yes,578205.0
+2615.3155841849075,7.0,2011,Indore,Highway Facing,Unfurnished,Apartment,No,672240.0
+2912.8346839797678,7.0,2010,Noida,Main Road,Semi-Furnished,Apartment,No,744381.0
+1801.805317541565,7.0,2017,Prayagraj,Main Road,Furnished,Independent House,Yes,620608.0
+1995.478164746734,2.0,2001,Indore,Residential Lane,Semi-Furnished,Independent House,Yes,498474.0
+2276.93797806152,6.0,2001,Indore,Corner Plot,Unfurnished,Apartment,Yes,592179.0
+2929.2834837612995,5.0,2002,Indore,Highway Facing,Furnished,Apartment,No,673320.0
+1371.219674658258,4.0,2010,Delhi,Residential Lane,Furnished,Duplex,No,537743.0
+1883.2650581479234,3.0,2017,Delhi,Corner Plot,Unfurnished,Villa,No,584590.0
+1760.0327213139362,3.0,2019,Lucknow,Gated Society,Semi-Furnished,Apartment,No,443062.0
+1888.388043009067,7.0,1985,Noida,Residential Lane,Semi-Furnished,Independent House,Yes,605901.0
+1986.19034613682,2.0,1998,Noida,Main Road,Semi-Furnished,Independent House,No,583043.0
+1713.7128360309275,5.0,2010,Prayagraj,Residential Lane,Semi-Furnished,Independent House,No,430877.0
+1854.4151181620718,3.0,1993,Prayagraj,Main Road,Unfurnished,Independent House,No,441189.0
+2460.663754566243,4.0,1996,Indore,Corner Plot,Semi-Furnished,Apartment,No,541348.0
+2214.480308668457,6.0,2020,Lucknow,Corner Plot,Unfurnished,Independent House,Yes,657809.0
+1871.6641423034093,4.0,1990,Prayagraj,Highway Facing,Furnished,Apartment,Yes,436874.0
+1563.7328684237473,4.0,1989,Prayagraj,Main Road,Semi-Furnished,Apartment,No,394701.0
+2546.581827035324,3.0,2008,Jaipur,Residential Lane,Unfurnished,Independent House,No,554804.0
+1865.4754209053824,7.0,2015,Lucknow,Corner Plot,Furnished,Independent House,No,614322.0
+2511.424720692773,3.0,1989,Lucknow,Main Road,Semi-Furnished,Apartment,Yes,591075.0
+,2.0,1996,Indore,Residential Lane,Furnished,Independent House,No,479128.0
+2504.232036008565,5.0,2013,Prayagraj,Residential Lane,Furnished,Independent House,No,639094.0
+2502.93325431422,2.0,1985,Kanpur,Gated Society,Semi-Furnished,Apartment,No,527024.0
+3103.8579856924935,4.0,1994,Prayagraj,Gated Society,Furnished,Independent House,No,763786.0
+3024.0074078033313,5.0,2016,Noida,Highway Facing,Furnished,Villa,No,884376.0
+2290.5343149194855,2.0,1995,Delhi,Corner Plot,Semi-Furnished,Apartment,No,565545.0
+2408.840788329007,2.0,2005,Jaipur,Main Road,Semi-Furnished,Independent House,No,623102.0
+1987.449623084241,3.0,2008,Kanpur,Corner Plot,Furnished,Apartment,No,499259.0
+2588.8752417737387,6.0,2024,Noida,Highway Facing,Semi-Furnished,Apartment,No,742073.0
+1843.4293514209674,2.0,1996,Prayagraj,Main Road,,Duplex,No,457379.0
+2709.776787163577,6.0,2003,Noida,Highway Facing,Furnished,Villa,No,869636.0
+2331.719207462029,3.0,1997,Lucknow,Residential Lane,Furnished,Apartment,No,536703.0
+1971.961337622665,7.0,1993,Prayagraj,Gated Society,Semi-Furnished,Duplex,No,618145.0
+1676.9990986720222,3.0,1999,Jaipur,Corner Plot,Semi-Furnished,Apartment,Yes,450193.0
+2514.60345306526,2.0,1988,Noida,Gated Society,Furnished,Apartment,Yes,639144.0
+1554.7017441978385,4.0,2023,Jaipur,Highway Facing,Furnished,Villa,Yes,612160.0
+3123.2710703549114,6.0,2009,Noida,Gated Society,Furnished,Apartment,Yes,828379.0
+794.0251728907665,5.0,2012,Prayagraj,Residential Lane,Unfurnished,Villa,No,362270.0
+2291.8703503994952,7.0,1995,Lucknow,Gated Society,Furnished,Independent House,No,694050.0
+2527.5199937015914,7.0,1999,Gurugram,Highway Facing,Furnished,Duplex,Yes,798935.0
+1646.7805393880699,3.0,2020,Delhi,Gated Society,Unfurnished,Independent House,No,527653.0
+3333.45254062444,3.0,1998,Delhi,Gated Society,Furnished,Apartment,No,841504.0
+1714.6475234722632,3.0,2001,Gurugram,Highway Facing,Semi-Furnished,Independent House,No,488412.0
+2549.8855167716893,3.0,2008,Kanpur,Highway Facing,Semi-Furnished,Duplex,Yes,629956.0
+1006.026136041482,2.0,1997,Lucknow,Corner Plot,Semi-Furnished,Villa,No,373658.0
+2635.0664229768468,3.0,1996,Indore,Corner Plot,Unfurnished,Apartment,No,550117.0
+2322.700173782942,5.0,2000,Jaipur,Main Road,Semi-Furnished,Duplex,No,665811.0
+1676.801833773934,7.0,2020,Lucknow,Highway Facing,Semi-Furnished,Apartment,No,489954.0
+1933.7043268131947,3.0,1986,Noida,Residential Lane,Furnished,Apartment,No,465074.0
+1303.1250204916255,4.0,2005,Lucknow,Main Road,Furnished,Apartment,Yes,427607.0
+1936.6827856630712,5.0,2024,Jaipur,Highway Facing,Unfurnished,Apartment,No,503673.0
+2417.689366790361,6.0,2020,Noida,Main Road,Unfurnished,Apartment,No,650928.0
+2572.449927698776,7.0,2007,Kanpur,Main Road,Unfurnished,Apartment,Yes,657127.0
+1294.2248779389347,6.0,2003,Delhi,Gated Society,Furnished,Independent House,No,586043.0
+,5.0,2018,Jaipur,Highway Facing,Furnished,Apartment,No,583729.0
+2488.0774663572734,4.0,2003,Kanpur,Residential Lane,Unfurnished,Independent House,No,591204.0
+3221.156090109075,2.0,1989,Prayagraj,Highway Facing,Furnished,Duplex,No,711736.0
+1915.3276711435497,6.0,2002,Gurugram,Corner Plot,Furnished,Duplex,Yes,685190.0
+2297.558544002957,4.0,2003,Lucknow,Main Road,Furnished,Villa,No,656963.0
+1894.116439438666,7.0,2023,Noida,Highway Facing,Semi-Furnished,Independent House,No,626727.0
+2001.9826766527733,,2015,Jaipur,Corner Plot,Furnished,Independent House,No,646793.0
+2748.697642306134,7.0,1992,Gurugram,Residential Lane,Furnished,Apartment,No,719403.0
+1161.8574533455308,4.0,1998,Jaipur,Corner Plot,Furnished,Apartment,No,347599.0
+2050.027082630945,,2015,Prayagraj,Corner Plot,Furnished,Apartment,No,485379.0
+2162.5321161576258,3.0,1999,Noida,Main Road,Furnished,Independent House,No,623407.0
+2617.9575086761092,3.0,1990,Prayagraj,Residential Lane,Furnished,Apartment,No,578760.0
+2727.5231116790133,6.0,2016,Kanpur,Residential Lane,Furnished,Apartment,Yes,711620.0
+1364.8504875680997,6.0,1986,Jaipur,Main Road,Furnished,Villa,Yes,577467.0
+,7.0,1988,Gurugram,Highway Facing,Semi-Furnished,Apartment,No,492655.0
+1711.9599048725704,5.0,2009,Lucknow,Gated Society,Semi-Furnished,Independent House,No,565231.0
+1981.98246390295,2.0,1986,Lucknow,Residential Lane,Furnished,Independent House,Yes,515115.0
+6680.510004709024,4.0,2019,Lucknow,Gated Society,Semi-Furnished,Duplex,No,1366762.1711931191
+2574.749279616418,5.0,1997,Delhi,Main Road,Unfurnished,Independent House,No,688488.0
+2089.738964963167,6.0,2010,Jaipur,Gated Society,Semi-Furnished,Independent House,No,601347.0
+1840.355886420933,4.0,1991,Kanpur,Main Road,Furnished,Independent House,No,511156.0
+2157.5660432655422,5.0,1991,Prayagraj,Highway Facing,Furnished,Apartment,No,504223.0
+1378.10953087423,7.0,2004,Lucknow,Main Road,Unfurnished,Independent House,Yes,516095.0
+1871.8540177635484,6.0,2023,Kanpur,Gated Society,Unfurnished,Independent House,No,604897.0
+1626.603303884414,4.0,2002,Indore,Highway Facing,Semi-Furnished,Independent House,Yes,476333.0
+1532.8912816524232,6.0,2012,Prayagraj,Corner Plot,Semi-Furnished,Apartment,No,446372.0
+1865.890241808831,6.0,2022,Lucknow,Residential Lane,Unfurnished,Independent House,No,527382.0
+3721.376955896544,6.0,2023,Gurugram,Gated Society,Unfurnished,Apartment,No,924877.0
+2794.0308325266205,6.0,2023,Kanpur,Residential Lane,Furnished,Villa,No,825096.0
+2931.709927111933,4.0,2019,Jaipur,Main Road,,Apartment,No,690087.0
+2136.6266720962913,3.0,1994,Noida,Residential Lane,Semi-Furnished,Duplex,Yes,603264.0
+1435.720460111539,7.0,2005,Kanpur,Main Road,Unfurnished,Independent House,Yes,515166.0
+2515.4101428198637,3.0,2022,Noida,Gated Society,Furnished,Independent House,No,745682.0
+2256.3665531870142,5.0,2015,Indore,Highway Facing,Furnished,Independent House,No,623455.0
+1895.8006006972273,4.0,2022,Gurugram,Main Road,Semi-Furnished,Apartment,No,571570.0
+2503.537284502185,5.0,1992,Jaipur,Residential Lane,Furnished,Independent House,No,656681.0
+2310.2483273871744,6.0,2000,Prayagraj,Gated Society,,Independent House,No,653100.0
+2252.6547086266096,7.0,2017,Delhi,Highway Facing,Furnished,Apartment,No,689598.0
+2610.8900641156038,5.0,1992,Prayagraj,Residential Lane,Furnished,Apartment,No,613935.0
+,2.0,2007,Lucknow,Main Road,Furnished,Villa,No,738476.0
+3226.9733123717733,3.0,2002,Lucknow,Gated Society,Semi-Furnished,Duplex,No,810033.0
+1938.2795648736162,6.0,2014,Gurugram,Highway Facing,Furnished,Independent House,Yes,685243.0
+2187.3376478605246,3.0,2019,Lucknow,Highway Facing,Semi-Furnished,Apartment,No,507919.0
+2459.5242859170544,4.0,1985,Gurugram,Corner Plot,Semi-Furnished,Apartment,No,582821.0
+1672.671849097274,4.0,2023,Jaipur,Main Road,Unfurnished,Apartment,No,420936.0
+2579.759977366832,5.0,2004,Lucknow,Corner Plot,Semi-Furnished,Independent House,No,664738.0
+2658.9709963875307,3.0,2003,Indore,Highway Facing,Furnished,Independent House,No,618721.0
+1931.7620448781904,2.0,2002,Prayagraj,Corner Plot,Semi-Furnished,Independent House,No,485855.0
+2734.939703489258,4.0,1993,Delhi,Gated Society,Furnished,Apartment,No,732500.0
+3269.5266964783623,3.0,2023,Gurugram,Corner Plot,Furnished,Apartment,Yes,833496.0
+2356.4704822419844,5.0,1996,Kanpur,Corner Plot,Furnished,Villa,No,694331.0
+2272.7025582331876,2.0,2017,Noida,Main Road,Furnished,Apartment,No,591822.0
+1953.5813773114592,7.0,2013,Lucknow,Residential Lane,Semi-Furnished,Apartment,No,512760.0
+,5.0,2009,Prayagraj,Corner Plot,Semi-Furnished,Independent House,No,662505.0
+2084.2187648701424,3.0,1989,Jaipur,Gated Society,Unfurnished,Apartment,Yes,506362.0
+1871.973725617116,5.0,2013,Delhi,Gated Society,Furnished,Apartment,No,619770.0
+2215.443325726395,2.0,1997,Gurugram,Main Road,Furnished,Apartment,No,572456.0
+2894.5083657312016,3.0,2016,Kanpur,Gated Society,,Independent House,No,728194.0
+1776.7406903591818,2.0,2018,Jaipur,Highway Facing,Unfurnished,Independent House,No,465865.0
+2047.3506590264467,4.0,1996,Noida,Highway Facing,Semi-Furnished,Apartment,No,543166.0
+1796.7041985825053,6.0,2014,Delhi,Main Road,Furnished,Independent House,No,648950.0
+1525.6611739510313,4.0,2007,Indore,Residential Lane,Semi-Furnished,Independent House,No,459576.0
+2549.130451983676,5.0,2017,Gurugram,Main Road,Furnished,Villa,No,818945.0
+1454.1799551703962,6.0,2012,Delhi,Residential Lane,Semi-Furnished,Independent House,Yes,589015.0
+2222.771072617759,2.0,2002,Kanpur,Residential Lane,Semi-Furnished,Duplex,Yes,555390.0
+1090.4636610326738,7.0,1986,Kanpur,Residential Lane,Semi-Furnished,Independent House,No,321702.0
+2071.568148328306,3.0,2001,Prayagraj,Residential Lane,Unfurnished,Apartment,No,465769.0
+2225.060134628044,4.0,1998,Jaipur,Residential Lane,Unfurnished,Independent House,No,545932.0
+1888.4412246688469,2.0,1999,Delhi,Gated Society,Unfurnished,Duplex,No,558091.0
+2037.864152075109,3.0,1990,Indore,Main Road,Semi-Furnished,Apartment,No,444955.0
+2457.533813939344,5.0,2013,Prayagraj,Main Road,Furnished,Apartment,No,615193.0
+2693.648963667087,7.0,2013,Kanpur,Corner Plot,Furnished,Duplex,Yes,814401.0
+1760.0037979177298,4.0,1986,Noida,Highway Facing,Semi-Furnished,Duplex,No,519337.0
+2901.301162034934,2.0,1987,Noida,Main Road,Semi-Furnished,Apartment,No,654270.0
+2235.1192407655226,5.0,2020,Delhi,Highway Facing,Furnished,Duplex,Yes,749831.0
+2469.5437955383227,7.0,2006,Prayagraj,Main Road,Unfurnished,Apartment,No,603776.0
+1112.6109643493041,2.0,2023,Prayagraj,Highway Facing,Unfurnished,Apartment,No,287984.0
+2597.554792242032,6.0,2005,Lucknow,Gated Society,Unfurnished,Independent House,No,689572.0
+2494.1437983827877,2.0,1986,Noida,Main Road,Furnished,Independent House,No,658649.0
+2274.0891074565425,5.0,2009,Gurugram,Corner Plot,Unfurnished,Independent House,Yes,674803.0
+2359.236115123994,5.0,2015,Indore,Main Road,Furnished,Independent House,Yes,684447.0
+1722.4564711209173,5.0,1997,Jaipur,Main Road,Furnished,Apartment,No,487603.0
+2521.575805054857,2.0,2024,Indore,Residential Lane,Semi-Furnished,Apartment,No,546820.0
+1834.0177360287967,6.0,2006,Noida,Residential Lane,Furnished,Duplex,No,629517.0
+1653.0643130101143,4.0,2010,Jaipur,Gated Society,Furnished,Independent House,No,548043.0
+2555.0732416958062,7.0,2013,Gurugram,Gated Society,Semi-Furnished,Independent House,No,789462.0
+,3.0,1993,Prayagraj,Main Road,Unfurnished,Duplex,No,644252.0
+2549.197096371713,2.0,1988,Indore,Gated Society,Furnished,Villa,No,741103.0
+2089.5957950989045,2.0,2000,Gurugram,Residential Lane,Furnished,Apartment,No,504517.0
+2769.434077680716,4.0,2020,Indore,Main Road,Semi-Furnished,Apartment,No,631711.0
+2016.6878125011424,6.0,2022,Kanpur,Main Road,Semi-Furnished,Duplex,No,620077.0
+2286.7651791381472,6.0,2010,Noida,Residential Lane,Semi-Furnished,Apartment,No,622814.0
+1662.0123605109407,7.0,2024,Noida,Gated Society,Semi-Furnished,Independent House,Yes,647236.0
+2141.815286681558,7.0,2002,Delhi,Corner Plot,Semi-Furnished,Apartment,No,638596.0
+2317.9939348660673,7.0,2012,Jaipur,Highway Facing,Unfurnished,Villa,Yes,771495.0
+1148.7757095856227,5.0,1999,Prayagraj,Gated Society,Unfurnished,Independent House,No,382053.0
+2090.8335478167164,3.0,2022,Noida,Highway Facing,Semi-Furnished,Apartment,No,530276.0
+1890.9868453565655,3.0,1998,Gurugram,Main Road,Unfurnished,Independent House,No,540206.0
+1849.9220505427588,7.0,2012,Delhi,Gated Society,Semi-Furnished,Duplex,No,701811.0
+2154.5444425853475,5.0,2016,Prayagraj,Gated Society,Furnished,Independent House,Yes,708014.0
+2305.004088279041,6.0,2005,Delhi,Highway Facing,Furnished,Apartment,Yes,709247.0
+1185.245596461576,6.0,2001,Kanpur,Corner Plot,Semi-Furnished,Apartment,No,371885.0
+2077.839520937078,6.0,2008,Indore,Highway Facing,Semi-Furnished,Apartment,Yes,561467.0
+2266.5758224343763,6.0,2018,Noida,Highway Facing,Unfurnished,Duplex,No,680122.0
+1107.9220262538909,5.0,2008,Kanpur,Gated Society,Semi-Furnished,Apartment,No,362466.0
+2283.348764637858,3.0,2021,Jaipur,Corner Plot,Unfurnished,Apartment,No,493058.0
+2226.806534715822,7.0,2012,Lucknow,Residential Lane,Unfurnished,Apartment,Yes,548593.0
+1642.6475958247718,6.0,1991,Noida,Highway Facing,Semi-Furnished,Villa,Yes,598037.0
+1574.067924739603,3.0,2009,Lucknow,Main Road,Semi-Furnished,Apartment,No,416493.0
+2803.1009150266395,5.0,2005,Kanpur,Main Road,Unfurnished,Independent House,No,632116.0
+1441.1196736203024,3.0,1995,Lucknow,Highway Facing,Furnished,Duplex,No,447982.0
+2293.9554436830003,3.0,2013,Noida,Corner Plot,Semi-Furnished,Apartment,No,583046.0
+2763.0769658914487,5.0,2024,Indore,Highway Facing,Furnished,Apartment,No,678692.0
+1584.004713350611,2.0,1992,Noida,Main Road,Furnished,Apartment,No,431796.0
+2132.160764774639,5.0,2009,Kanpur,Residential Lane,Furnished,Villa,No,656952.0
+1800.178072540458,2.0,2022,Prayagraj,Highway Facing,Furnished,Apartment,No,389902.0
+2797.9062991086585,2.0,2000,Delhi,Corner Plot,Furnished,Independent House,No,745298.0
+1891.9320501987957,7.0,1997,Delhi,Residential Lane,Semi-Furnished,Apartment,No,567850.0
+2629.044397221803,2.0,2009,Kanpur,Corner Plot,Semi-Furnished,Apartment,No,563730.0
+1811.2023714743216,7.0,1988,Lucknow,Highway Facing,Semi-Furnished,Independent House,No,539603.0
+2028.7586620880163,7.0,2013,Delhi,Residential Lane,Semi-Furnished,Apartment,No,641477.0
+1894.5053639242492,3.0,2010,Delhi,Residential Lane,Unfurnished,Independent House,No,544405.0
+2168.1507375677,2.0,1986,Prayagraj,Residential Lane,Semi-Furnished,Apartment,No,408435.0
+2207.689998783129,5.0,1996,Jaipur,Highway Facing,Semi-Furnished,Independent House,No,559067.0
+2531.8991638529037,3.0,1989,Gurugram,Main Road,Semi-Furnished,Duplex,Yes,716318.0
+2234.462651440001,7.0,2023,Noida,Main Road,Semi-Furnished,Independent House,No,741838.0
+2102.858035321778,7.0,2011,Jaipur,Corner Plot,Unfurnished,Independent House,No,579881.0
+2078.1008123860574,5.0,2000,Gurugram,Gated Society,Furnished,Independent House,Yes,714204.0
+1861.9031985041177,2.0,1999,Noida,Corner Plot,Unfurnished,Independent House,Yes,508792.0
+1840.5688403668278,5.0,2019,Indore,Main Road,Furnished,Duplex,No,613071.0
+1775.1717549441764,3.0,2006,Noida,Main Road,Semi-Furnished,Villa,No,617943.0
+3158.3068465863967,2.0,2013,Kanpur,Highway Facing,Semi-Furnished,Apartment,No,689676.0
+1591.2102774976975,4.0,2018,Noida,Main Road,Furnished,Independent House,Yes,628948.0
+1848.1501886202498,6.0,1987,Lucknow,Residential Lane,Unfurnished,Independent House,Yes,520115.0
+3242.8206223346665,6.0,2011,Gurugram,Main Road,Unfurnished,Independent House,Yes,879873.0
+2465.8286549890413,4.0,2018,Delhi,Corner Plot,Furnished,Independent House,No,760151.0
+3486.5209233629007,4.0,1990,Indore,Residential Lane,Semi-Furnished,Villa,Yes,864560.0
+1918.5767926213637,6.0,1994,Jaipur,Main Road,,Apartment,No,496056.0
+2085.963675106729,3.0,2001,Jaipur,Main Road,Unfurnished,Villa,No,607344.0
+2249.6741803354093,5.0,2020,Prayagraj,Highway Facing,Semi-Furnished,Apartment,No,543179.0
+2486.276035692336,4.0,2015,Kanpur,Gated Society,Semi-Furnished,Apartment,No,613200.0
+3130.818901313461,,1995,Prayagraj,Gated Society,Unfurnished,Independent House,No,736310.0
+2013.618780003058,6.0,2021,Kanpur,Highway Facing,Unfurnished,Apartment,No,508271.0
+2131.64282256066,7.0,2013,Noida,Highway Facing,Semi-Furnished,Duplex,Yes,714091.0
+1136.4996274446771,7.0,1991,Delhi,Main Road,Semi-Furnished,Apartment,No,465512.0
+1138.0308834108464,6.0,2021,Lucknow,Highway Facing,Unfurnished,Independent House,No,400108.0
+1923.0367096007553,6.0,2020,Prayagraj,Main Road,Furnished,Apartment,No,544436.0
+1568.1317245388914,5.0,1990,Prayagraj,Gated Society,Furnished,Independent House,No,497873.0
+1129.0185364308963,5.0,2001,Indore,Corner Plot,Semi-Furnished,Duplex,Yes,481231.0
+3367.114325465377,3.0,1999,Noida,Residential Lane,Semi-Furnished,Apartment,No,734398.0
+1661.7354417091078,6.0,2011,Kanpur,Highway Facing,Semi-Furnished,Duplex,No,540625.0
+1734.4611341975617,7.0,1996,Prayagraj,Highway Facing,Semi-Furnished,Independent House,No,524265.0
+1259.9600446452494,4.0,2018,Gurugram,Corner Plot,Semi-Furnished,Duplex,Yes,556128.0
+2618.0126183425687,3.0,2021,Kanpur,Residential Lane,Semi-Furnished,Apartment,Yes,602547.0
+2216.9111706981244,4.0,2008,Prayagraj,Highway Facing,Semi-Furnished,Villa,Yes,620314.0
+2444.056610198393,4.0,1996,Jaipur,Highway Facing,Unfurnished,Independent House,No,572811.0
+2157.9551800243257,,1994,Kanpur,Highway Facing,Semi-Furnished,Independent House,No,554435.0
+2197.0346751502234,6.0,2012,Jaipur,Main Road,Unfurnished,Apartment,No,544181.0
+1979.4966435507301,3.0,2024,Gurugram,Residential Lane,Furnished,Apartment,No,573593.0
+2439.3809754518225,2.0,2003,Lucknow,Gated Society,,Villa,No,684385.0
+2855.097220125412,3.0,1985,Delhi,Corner Plot,Furnished,Apartment,Yes,717183.0
+1465.2756777072627,3.0,1986,Kanpur,Main Road,Furnished,Duplex,No,451184.0
+2812.2480613153894,3.0,2023,Prayagraj,Highway Facing,Furnished,Villa,No,742729.0
+1998.4089496761098,3.0,2014,Noida,Residential Lane,Semi-Furnished,Apartment,No,531907.0
+1867.1640704167014,7.0,2023,Gurugram,Main Road,Semi-Furnished,Duplex,Yes,730677.0
+1843.1198503477735,4.0,2020,Prayagraj,Corner Plot,Semi-Furnished,Apartment,Yes,511734.0
+1963.259269014463,2.0,1990,Kanpur,Gated Society,Semi-Furnished,Duplex,Yes,539480.0
+2369.7002464515695,6.0,2001,Kanpur,Gated Society,Semi-Furnished,Duplex,No,679735.0
+2108.8543142296166,4.0,1994,Lucknow,Gated Society,Semi-Furnished,Duplex,No,593038.0
+2296.3462221199516,2.0,2023,Delhi,Residential Lane,,Apartment,No,574167.0
+2461.57363976072,2.0,2007,Jaipur,Corner Plot,Semi-Furnished,Villa,Yes,667439.0
+1646.9639920165864,4.0,1990,Noida,Main Road,Semi-Furnished,Independent House,Yes,521881.0
+3521.660005482019,3.0,2020,Lucknow,Corner Plot,Semi-Furnished,Apartment,Yes,808756.0
+1263.9537734899154,3.0,2021,Noida,Residential Lane,Furnished,Apartment,No,400808.0
+2541.0818292285053,5.0,2004,Delhi,Residential Lane,Unfurnished,Duplex,No,643518.0
+2901.23756011145,7.0,2004,Delhi,Gated Society,Semi-Furnished,Apartment,No,812382.0
+2174.5563305035116,4.0,2001,Prayagraj,Highway Facing,Semi-Furnished,Apartment,No,491874.0
+3004.3671396637765,2.0,1993,Prayagraj,Gated Society,Furnished,Villa,No,775219.0
+2138.680067081188,6.0,1985,Kanpur,Residential Lane,Unfurnished,Independent House,Yes,577915.0
+3614.597424622233,4.0,1994,Kanpur,Residential Lane,Unfurnished,Apartment,No,668738.0
+2562.834873461939,6.0,1992,Prayagraj,Gated Society,Furnished,Duplex,No,693793.0
+1494.9817281065352,7.0,1995,Lucknow,Corner Plot,Unfurnished,Apartment,Yes,419352.0
+1468.1121777679905,6.0,1990,Noida,Main Road,Semi-Furnished,Independent House,Yes,504057.0
+2211.234035404948,7.0,2009,Indore,Residential Lane,Furnished,Duplex,No,643945.0
+1887.4505176584526,5.0,2007,Delhi,Residential Lane,Furnished,Apartment,No,586634.0
+1928.7108959118261,6.0,2016,Indore,Highway Facing,Semi-Furnished,Apartment,No,488661.0
+2522.738557891599,5.0,2021,Delhi,Residential Lane,Furnished,Independent House,No,746353.0
+1886.3272627174438,4.0,1986,Delhi,Highway Facing,Semi-Furnished,Villa,No,610715.0
+2141.8166684243365,3.0,2024,Indore,Residential Lane,Semi-Furnished,Apartment,Yes,567484.0
+1477.2060824923396,7.0,2001,Kanpur,Highway Facing,Semi-Furnished,Duplex,No,507577.0
+,7.0,1995,Lucknow,Highway Facing,,Apartment,No,591433.0
+2364.418532372224,4.0,2005,Lucknow,Corner Plot,Semi-Furnished,Independent House,No,609185.0
+1389.3108464613863,3.0,2022,Jaipur,Corner Plot,Furnished,Apartment,No,400557.0
+1860.3820641128827,5.0,1986,Kanpur,Gated Society,Unfurnished,Duplex,No,513929.0
+2020.329713870026,2.0,2001,Kanpur,Gated Society,Semi-Furnished,Duplex,No,538305.0
+1832.8667360601826,4.0,1992,Prayagraj,Corner Plot,Unfurnished,Independent House,Yes,494298.0
+1291.34676293055,7.0,2017,Lucknow,Residential Lane,Furnished,Apartment,No,429848.0
+1973.9362849232548,7.0,1999,Lucknow,Residential Lane,Semi-Furnished,Apartment,No,533298.0
+8858.260498633452,4.0,2013,Delhi,Corner Plot,Unfurnished,Apartment,No,1273974.9167024267
+2290.9720131648373,2.0,1993,Jaipur,Gated Society,Semi-Furnished,Independent House,No,548699.0
+2075.091695720491,7.0,2020,Delhi,Residential Lane,Unfurnished,Apartment,No,609965.0
+1968.8522669250046,4.0,1995,Jaipur,Highway Facing,Semi-Furnished,Apartment,No,471386.0
+1789.7318304384194,4.0,1993,Jaipur,Residential Lane,Furnished,Independent House,No,487444.0
+1989.2318396727612,5.0,2011,Lucknow,Main Road,Semi-Furnished,Villa,No,653213.0
+2111.7693399135587,4.0,1988,Lucknow,Highway Facing,Semi-Furnished,Apartment,No,525335.0
+3129.0539135084236,5.0,1995,Noida,Corner Plot,Furnished,Duplex,No,861288.0
+2530.4332436176405,4.0,1993,Kanpur,Main Road,Semi-Furnished,Villa,Yes,689816.0
+,4.0,1992,Delhi,Highway Facing,Semi-Furnished,Apartment,No,543668.0
+2747.1751569992307,3.0,1998,Noida,Residential Lane,Semi-Furnished,Apartment,No,619009.0
+1923.669120923802,6.0,2008,Jaipur,Highway Facing,Semi-Furnished,Apartment,No,484622.0
+2222.676088019697,5.0,2007,Jaipur,Gated Society,Semi-Furnished,Apartment,No,599370.0
+3245.1476333710307,2.0,2010,Jaipur,Corner Plot,Semi-Furnished,Independent House,No,757542.0
+2852.3800107232646,3.0,2011,Lucknow,Corner Plot,Semi-Furnished,Apartment,Yes,695554.0
+1592.5910854902845,6.0,2002,Jaipur,Main Road,Unfurnished,Apartment,No,416426.0
+1874.64903578032,3.0,1994,Prayagraj,Corner Plot,Semi-Furnished,Duplex,No,465479.0
+1500.9765533992445,5.0,2021,Lucknow,Main Road,Furnished,Independent House,No,517761.0
+2348.532241529638,5.0,2006,Noida,Residential Lane,Semi-Furnished,Apartment,No,589247.0
+1684.9546715930446,4.0,2002,Noida,Residential Lane,Unfurnished,Apartment,No,406783.0
+2569.2685542377067,6.0,2015,Indore,Main Road,Semi-Furnished,Villa,No,787687.0
+2036.9715059898845,2.0,2016,Delhi,Corner Plot,Unfurnished,Duplex,No,568739.0
+2632.523416597699,4.0,1999,Delhi,Gated Society,Semi-Furnished,Apartment,No,689382.0
+2199.264652638867,4.0,1993,Prayagraj,Highway Facing,Semi-Furnished,Apartment,No,503304.0
+2141.408992143254,5.0,2003,Noida,Highway Facing,Furnished,Duplex,No,630502.0
+1874.297720919903,5.0,2013,Lucknow,Gated Society,Unfurnished,Villa,Yes,692626.0
+1248.3554982336102,2.0,1990,Gurugram,Highway Facing,Semi-Furnished,Independent House,No,420714.0
+2448.0985168780617,5.0,2021,Indore,Residential Lane,Semi-Furnished,Independent House,No,631656.0
+2065.3710781519953,6.0,2015,Jaipur,Corner Plot,Unfurnished,Independent House,No,589617.0
+1905.443606165663,7.0,2022,Gurugram,Highway Facing,Furnished,Apartment,No,611146.0
+2214.6147558930156,7.0,1997,Prayagraj,Residential Lane,Unfurnished,Duplex,Yes,610625.0
+2142.2677608400068,2.0,2013,Noida,Main Road,Unfurnished,Apartment,No,525838.0
+2439.4314099453877,7.0,2009,Indore,Corner Plot,Semi-Furnished,Apartment,No,608409.0
+2270.745779859935,3.0,1985,Prayagraj,Main Road,Unfurnished,Apartment,No,450512.0
+2043.233033448826,7.0,2001,Jaipur,Residential Lane,Semi-Furnished,Apartment,Yes,581738.0
+1778.1128995298347,7.0,1990,Indore,Gated Society,Furnished,Apartment,Yes,556191.0
+,6.0,2020,Indore,Residential Lane,Semi-Furnished,Duplex,Yes,444230.0
+1884.2545826020018,2.0,1985,Kanpur,Main Road,Furnished,Apartment,No,419106.0
+1514.8416523714814,7.0,1992,Indore,Main Road,Furnished,Duplex,No,546877.0
+1803.2028612414067,2.0,2016,Gurugram,Main Road,Semi-Furnished,Apartment,No,499389.0
+1413.2362395868904,6.0,2001,Lucknow,Corner Plot,Furnished,Independent House,No,504999.0
+831.282912556354,6.0,1999,Gurugram,Corner Plot,Furnished,Duplex,No,447061.0
+2258.9643791220733,2.0,2008,Kanpur,Corner Plot,Semi-Furnished,Independent House,No,533074.0
+1985.1499080867563,4.0,2006,Noida,Highway Facing,Furnished,Independent House,Yes,636029.0
+1466.1964063873509,4.0,2005,Jaipur,Corner Plot,,Independent House,Yes,512052.0
+2573.3084309453093,5.0,2001,Kanpur,Highway Facing,Semi-Furnished,Independent House,No,635520.0
+2363.6041292147993,6.0,2019,Indore,Gated Society,Furnished,Villa,No,782560.0
+2362.3779162723317,5.0,1985,Gurugram,Gated Society,Furnished,Independent House,No,699940.0
+2269.9539163164163,4.0,2000,Noida,Residential Lane,Semi-Furnished,Apartment,No,553365.0
+1679.7751806570213,4.0,2014,Gurugram,Main Road,Semi-Furnished,Independent House,No,563639.0
+2504.462549469993,3.0,1995,Kanpur,Highway Facing,Furnished,Apartment,No,560917.0
+2140.037119020095,7.0,1998,Gurugram,Highway Facing,Furnished,Apartment,No,634025.0
+1584.1231729789079,2.0,2015,Kanpur,Gated Society,Semi-Furnished,Independent House,Yes,511388.0
+1049.4789677512408,2.0,2001,Lucknow,Gated Society,Furnished,Villa,Yes,485336.0
+3809.9985508603313,5.0,1987,Lucknow,Residential Lane,Semi-Furnished,Apartment,Yes,809701.0
+2492.3153102136243,5.0,1988,Lucknow,Highway Facing,Furnished,Duplex,No,642327.0
+1663.4494096511135,6.0,2015,Delhi,Highway Facing,Semi-Furnished,Duplex,No,630978.0
+2258.883157827203,2.0,1998,Delhi,Highway Facing,Unfurnished,Villa,No,657681.0
+2392.377085576918,,2010,Gurugram,Highway Facing,Unfurnished,Duplex,No,691366.0
+1386.672581884543,6.0,2003,Kanpur,Main Road,Unfurnished,Apartment,No,411902.0
+1430.5068644985386,2.0,1996,Kanpur,Main Road,Furnished,Apartment,No,330526.0
+3132.5137961610963,5.0,1994,Delhi,Gated Society,Semi-Furnished,Apartment,Yes,848126.0
+2098.9466988782574,6.0,2016,Noida,Main Road,Unfurnished,Duplex,Yes,668447.0
+2436.0124058210117,7.0,2002,Prayagraj,Main Road,Unfurnished,Apartment,Yes,631611.0
+2478.2240504123265,3.0,1989,Prayagraj,Residential Lane,Furnished,Independent House,Yes,645516.0
+2480.8569450858236,2.0,2017,Indore,Gated Society,Semi-Furnished,Duplex,Yes,680453.0
+2162.587453517549,5.0,1996,Delhi,Highway Facing,,Independent House,No,696907.0
+2378.6432038655676,3.0,1998,Noida,Main Road,Furnished,Villa,No,726365.0
+1299.4955933280226,6.0,2003,Kanpur,Highway Facing,Semi-Furnished,Independent House,No,416729.0
+2411.0070297053235,2.0,2009,Gurugram,Corner Plot,Unfurnished,Apartment,No,569403.0
+2586.685830707606,4.0,2007,Noida,Corner Plot,Unfurnished,Independent House,No,652905.0
+2656.4687676157637,4.0,1988,Noida,Highway Facing,Semi-Furnished,Apartment,No,597546.0
+1758.4583426579734,,2008,Delhi,Corner Plot,Furnished,Apartment,No,521830.0
+1559.3603314469826,3.0,2000,Kanpur,Corner Plot,Semi-Furnished,Independent House,Yes,457205.0
+2331.921760217113,4.0,2005,Delhi,Main Road,Semi-Furnished,Independent House,No,692499.0
+1479.160000696751,6.0,2017,Kanpur,Main Road,Unfurnished,Independent House,Yes,493112.0
+2716.2979889309877,3.0,2015,Noida,Gated Society,Semi-Furnished,Apartment,No,661917.0
+1375.8970579937904,7.0,2009,Kanpur,Highway Facing,Furnished,Independent House,No,511841.0
+1852.8739118284802,4.0,2019,Kanpur,Residential Lane,Semi-Furnished,Apartment,No,457032.0
+1690.8959567423888,4.0,2020,Indore,Residential Lane,Unfurnished,Villa,Yes,560322.0
+2719.790297328,6.0,2000,Jaipur,Gated Society,Furnished,Independent House,Yes,795024.0
+1415.2453827702616,2.0,1986,Noida,Gated Society,Unfurnished,Independent House,No,417392.0
+2480.4471442383997,5.0,1988,Jaipur,Gated Society,Furnished,Villa,Yes,793977.0
+2608.945814741024,6.0,2001,Kanpur,Main Road,Furnished,Independent House,No,707866.0
+2036.7200813534266,6.0,1997,Jaipur,Highway Facing,Unfurnished,Independent House,Yes,601560.0
+2221.4809664807162,6.0,1997,Indore,Highway Facing,Furnished,Independent House,No,632098.0
+3102.567508755015,7.0,2023,Gurugram,Main Road,Semi-Furnished,Independent House,No,888507.0
+3083.534903862742,4.0,1987,Jaipur,Main Road,Semi-Furnished,Apartment,No,682270.0
+,5.0,1997,Prayagraj,Highway Facing,Semi-Furnished,Independent House,No,474108.0
+1870.608994861549,7.0,1988,Jaipur,Main Road,Furnished,Apartment,No,555865.0
+2029.2849547423389,6.0,2007,Noida,Residential Lane,Semi-Furnished,Duplex,Yes,635211.0
+2609.948398242832,7.0,2013,Kanpur,Highway Facing,Semi-Furnished,Independent House,No,695674.0
+1924.4037336025997,4.0,1992,Noida,Gated Society,Unfurnished,Apartment,No,510822.0
+1876.6790323005998,5.0,2021,Jaipur,Highway Facing,Semi-Furnished,Independent House,Yes,596353.0
+2493.8143243060713,3.0,1985,Lucknow,Main Road,Unfurnished,Duplex,Yes,608805.0
+3689.653871595886,7.0,2006,Noida,Residential Lane,Furnished,Independent House,No,963079.0
+2088.250594858516,5.0,1991,Indore,Highway Facing,Furnished,Independent House,No,554383.0
+3227.7317705396513,2.0,2013,Noida,Highway Facing,Furnished,Apartment,No,745818.0
+2215.6548966305354,6.0,1994,Indore,Corner Plot,Unfurnished,Apartment,No,518809.0
+2190.887374597614,4.0,2006,Prayagraj,Main Road,Semi-Furnished,Apartment,No,527060.0
+2264.5569997706302,4.0,2019,Kanpur,Main Road,Furnished,Apartment,Yes,620494.0
+2598.525478297717,5.0,2011,Delhi,Main Road,Semi-Furnished,Independent House,Yes,801207.0
+1020.5318729313854,4.0,1986,Prayagraj,Highway Facing,Semi-Furnished,Apartment,No,249726.0
+1476.949432314397,3.0,2019,Gurugram,Highway Facing,Furnished,Independent House,No,489544.0
+1461.2811027955024,7.0,1985,Kanpur,Main Road,Semi-Furnished,Apartment,Yes,440910.0
+2632.5695879826153,4.0,1986,Prayagraj,Highway Facing,Unfurnished,Apartment,No,510047.0
+1497.183425615277,5.0,2024,Prayagraj,Residential Lane,Semi-Furnished,Apartment,No,421508.0
+2638.4044483014345,,2015,Prayagraj,Corner Plot,Semi-Furnished,Apartment,Yes,620978.0
+2044.2980816975319,5.0,1993,Indore,Highway Facing,Semi-Furnished,Apartment,Yes,500074.0
+2732.238623770529,6.0,2006,Lucknow,Residential Lane,,Independent House,No,698404.0
+1922.8884103617756,4.0,2002,Indore,Main Road,Semi-Furnished,Villa,No,606012.0
+1945.3148306712903,5.0,2023,Delhi,Corner Plot,Furnished,Duplex,No,640439.0
+1415.6900355837515,6.0,1985,Indore,Main Road,Unfurnished,Apartment,No,378914.0
+2518.9267614563496,4.0,1987,Jaipur,Main Road,Semi-Furnished,Villa,No,711065.0
+1471.048488978738,6.0,2022,Lucknow,Corner Plot,Furnished,Apartment,No,431858.0
+1753.6936275169892,6.0,2024,Kanpur,Corner Plot,Unfurnished,Independent House,Yes,557210.0
+1525.9813364296454,4.0,1997,Kanpur,Residential Lane,Semi-Furnished,Apartment,No,347356.0
+2545.0101607070046,3.0,2020,Noida,Highway Facing,Unfurnished,Duplex,Yes,725112.0
+2638.2581196450265,5.0,2013,Jaipur,Corner Plot,Unfurnished,Apartment,No,599145.0
+,6.0,2011,Prayagraj,Highway Facing,Unfurnished,Independent House,Yes,670934.0
+2645.817856181503,7.0,1989,Gurugram,Highway Facing,Furnished,Apartment,Yes,763060.0
+2568.2924478091563,4.0,1992,Delhi,Gated Society,Furnished,Apartment,No,715063.0
+2009.2756327783084,4.0,1988,Noida,Corner Plot,Semi-Furnished,Apartment,No,496325.0
+2085.3571405869034,5.0,2004,Indore,Highway Facing,Furnished,Independent House,No,570302.0
+2019.8690489557005,5.0,1992,Jaipur,Residential Lane,Semi-Furnished,Apartment,No,502364.0
+1768.191843656536,3.0,2013,Gurugram,Residential Lane,Unfurnished,Apartment,No,433859.0
+2965.6213133729,5.0,2002,Delhi,Gated Society,Unfurnished,Duplex,No,828612.0
+1797.8132382535025,7.0,1994,Jaipur,Main Road,Semi-Furnished,Duplex,No,592005.0
+2625.645987689507,4.0,1985,Gurugram,Main Road,Furnished,Independent House,No,724737.0
+2337.8583676843446,5.0,1985,Indore,Corner Plot,Semi-Furnished,Apartment,No,546994.0
+1104.4620041007295,6.0,2021,Noida,Highway Facing,Furnished,Villa,Yes,578103.0
+1834.0281916714569,4.0,2018,Noida,Gated Society,Furnished,Apartment,No,558889.0
+3124.50803433774,3.0,1999,Delhi,Highway Facing,Furnished,Apartment,No,767255.0
+2372.9479522598613,4.0,2017,Kanpur,Residential Lane,Furnished,Apartment,No,555734.0
+1485.051526083796,6.0,1990,Indore,Gated Society,Unfurnished,Apartment,Yes,435255.0
+1930.58509300003,5.0,2010,Kanpur,Main Road,Furnished,Villa,No,647168.0
+1503.2068078903733,,2020,Prayagraj,Residential Lane,Semi-Furnished,Apartment,No,375473.0
+1325.4219931258363,,2003,Delhi,Residential Lane,Unfurnished,Independent House,Yes,436812.0
+1787.836930030322,4.0,2010,Lucknow,Highway Facing,Semi-Furnished,Independent House,No,497243.0
+1613.5962997347697,5.0,2006,Lucknow,Gated Society,Unfurnished,Independent House,Yes,576355.0
+1841.50594205946,3.0,1994,Delhi,Gated Society,Furnished,Apartment,No,550517.0
+2071.7966934295678,2.0,1988,Indore,Highway Facing,Furnished,Independent House,Yes,551990.0
+1420.6849753383913,4.0,2003,Jaipur,Main Road,Semi-Furnished,Apartment,Yes,401893.0
+1930.1860408127739,4.0,2019,Delhi,Corner Plot,,Apartment,No,568335.0
+2604.906282056286,2.0,1990,Delhi,Highway Facing,Furnished,Apartment,No,614288.0
+1978.8974610137038,4.0,2003,Noida,Corner Plot,Furnished,Apartment,Yes,595384.0
+2218.7050901735925,3.0,2015,Delhi,Residential Lane,Furnished,Apartment,No,622610.0
+1371.4111080784864,6.0,2013,Indore,Highway Facing,Semi-Furnished,Apartment,No,394977.0
+2975.0481164814237,2.0,1985,Noida,Residential Lane,Unfurnished,Duplex,Yes,696735.0
+,3.0,2003,Lucknow,Gated Society,Semi-Furnished,Duplex,No,550840.0
+2043.640439195664,,2009,Gurugram,Highway Facing,Semi-Furnished,Apartment,No,566017.0
+2973.98097522227,6.0,2016,Gurugram,Gated Society,Furnished,Apartment,No,821611.0
+,7.0,1999,Prayagraj,Gated Society,Semi-Furnished,Duplex,No,789685.0
+1502.219412736255,3.0,2024,Jaipur,Main Road,Furnished,Apartment,Yes,515158.0
+700.0,5.0,2015,Jaipur,Residential Lane,Semi-Furnished,Apartment,No,270983.0
+3053.184896535251,7.0,1998,Prayagraj,Residential Lane,,Independent House,No,728654.0
+2371.150507605134,3.0,2008,Indore,Highway Facing,Furnished,Independent House,No,588530.0
+2091.447816144781,3.0,1997,Prayagraj,Residential Lane,Semi-Furnished,Villa,No,582270.0
+2225.541850368078,5.0,1996,Prayagraj,Residential Lane,Furnished,Apartment,No,508711.0
+3257.004513990803,7.0,1989,Lucknow,Highway Facing,Furnished,Apartment,Yes,749900.0
+700.0,3.0,2010,Noida,Highway Facing,Semi-Furnished,Apartment,Yes,335518.0
+2415.1651299805667,5.0,2011,Delhi,Main Road,Semi-Furnished,Apartment,Yes,720602.0
+2123.1105945440877,5.0,2005,Jaipur,Gated Society,Unfurnished,Apartment,No,541348.0
+2093.6826754536164,4.0,2001,Delhi,Residential Lane,Unfurnished,Independent House,No,611751.0
+2126.848259838465,6.0,2017,Jaipur,Corner Plot,Unfurnished,Apartment,No,520857.0
+2486.209228287113,5.0,1993,Delhi,Corner Plot,Unfurnished,Apartment,No,626427.0
+2159.5286955657725,4.0,2009,Indore,Main Road,Semi-Furnished,Apartment,No,545906.0
+3001.85656326533,5.0,2022,Delhi,Highway Facing,Furnished,Apartment,No,822372.0
+3008.3813423331226,4.0,2014,Gurugram,Highway Facing,Semi-Furnished,Apartment,No,721908.0
+1496.1549432672514,4.0,2007,Kanpur,Corner Plot,Semi-Furnished,Independent House,No,415259.0
+2056.110555913851,7.0,1991,Indore,Highway Facing,Semi-Furnished,Apartment,No,490359.0
+2267.6062011613612,4.0,2013,Jaipur,Gated Society,Semi-Furnished,Duplex,No,640963.0
+2799.2451206921523,6.0,1990,Prayagraj,Residential Lane,Semi-Furnished,Apartment,Yes,690441.0
+2400.9668330588274,4.0,2007,Noida,Corner Plot,Unfurnished,Apartment,No,578269.0
+2481.9336315737382,6.0,2004,Indore,Residential Lane,Furnished,Apartment,No,602814.0
+1811.629263297642,6.0,1997,Delhi,Gated Society,Furnished,Independent House,No,653566.0
+1981.586567637681,4.0,2004,Kanpur,Highway Facing,Furnished,Independent House,No,538539.0
+1516.8015116493284,,2017,Indore,Main Road,Unfurnished,Independent House,No,496976.0
+2390.683695675915,6.0,1993,Jaipur,Main Road,Furnished,Villa,No,726191.0
+2559.976621829407,6.0,2015,Kanpur,Highway Facing,Unfurnished,Apartment,No,580428.0
+2700.0048276011744,4.0,1990,Lucknow,Residential Lane,Furnished,Apartment,Yes,610911.0
+2343.4540803489144,7.0,2010,Noida,Gated Society,Furnished,Apartment,No,715475.0
+1651.0802209731287,5.0,1997,Prayagraj,Gated Society,Furnished,Duplex,Yes,572534.0
+1977.1988963446825,3.0,1988,Delhi,Main Road,Furnished,Apartment,No,565708.0
+1588.521935476057,3.0,2013,Kanpur,Gated Society,Furnished,Apartment,No,430739.0
+2131.0992061009542,,2023,Indore,Gated Society,Unfurnished,Duplex,No,607874.0
+2855.0998757304055,4.0,1996,Prayagraj,Gated Society,Semi-Furnished,Independent House,No,687675.0
+2174.666227731544,5.0,2005,Indore,Main Road,Unfurnished,Apartment,No,511356.0
+2988.8703181436417,2.0,2012,Lucknow,Gated Society,Semi-Furnished,Duplex,Yes,780922.0
+3159.5211285413866,7.0,2008,Jaipur,Corner Plot,Semi-Furnished,Villa,No,896391.0
+1440.0263666340447,5.0,1999,Gurugram,Main Road,Semi-Furnished,Apartment,No,434716.0
+1941.5095846684953,5.0,2011,Delhi,Gated Society,Semi-Furnished,Duplex,No,683380.0
+2766.8601011314067,4.0,1991,Lucknow,Gated Society,Furnished,Apartment,Yes,709113.0
+2159.0462262732694,7.0,1988,Kanpur,Highway Facing,Unfurnished,Apartment,Yes,548660.0
+2853.2484816661176,2.0,2004,Noida,Highway Facing,Furnished,Apartment,Yes,677213.0
+2404.090795877889,2.0,1989,Gurugram,Highway Facing,Furnished,Independent House,No,619572.0
+3117.2263134689265,6.0,1995,Delhi,Main Road,Semi-Furnished,Independent House,No,866679.0
+3107.8151297780664,7.0,1994,Delhi,Highway Facing,Furnished,Independent House,No,860681.0
+2081.558223344448,6.0,1985,Gurugram,Corner Plot,Unfurnished,Independent House,No,609554.0
+1777.1749644908928,5.0,2012,Gurugram,Residential Lane,Furnished,Independent House,No,596702.0
+2576.447762700035,4.0,2006,Kanpur,Gated Society,Furnished,Villa,No,746579.0
+2089.8893101347967,4.0,2010,Prayagraj,Gated Society,Semi-Furnished,Independent House,No,597366.0
+1129.9670269544915,2.0,1996,Lucknow,Highway Facing,,Independent House,No,303144.0
+2118.2584177678814,5.0,2010,Prayagraj,Residential Lane,Semi-Furnished,Apartment,Yes,517768.0
+2198.697096126956,,1994,Prayagraj,Residential Lane,Unfurnished,Duplex,Yes,598581.0
+2196.0000727501615,3.0,1987,Indore,Residential Lane,Semi-Furnished,Apartment,Yes,475803.0
+2655.0663894168156,6.0,1997,Indore,Main Road,,Independent House,No,707987.0
+,6.0,2023,Lucknow,Residential Lane,Semi-Furnished,Apartment,Yes,544323.0
+2206.565229099763,2.0,2010,Lucknow,Corner Plot,Semi-Furnished,Independent House,No,541646.0
+2887.195502012465,7.0,2017,Prayagraj,Gated Society,Semi-Furnished,Independent House,No,753011.0
+2283.2740648436275,3.0,2018,Prayagraj,Highway Facing,Unfurnished,Villa,No,604921.0
+3263.347861242896,6.0,2009,Indore,Gated Society,Semi-Furnished,Independent House,No,837624.0
+3029.4350053836397,3.0,1995,Indore,Residential Lane,Furnished,Independent House,Yes,752510.0
+2302.844615348565,5.0,1986,Indore,Gated Society,Semi-Furnished,Independent House,Yes,644115.0
+1319.5945642305019,3.0,1996,Lucknow,Corner Plot,Furnished,Apartment,No,326582.0
+2326.883525083939,6.0,2001,Gurugram,Residential Lane,Furnished,Apartment,Yes,663138.0
+7808.573894020922,7.0,2005,Jaipur,Main Road,Furnished,Independent House,No,1353997.6904495487
+2347.417592897289,,2015,Kanpur,Corner Plot,Semi-Furnished,Independent House,No,606249.0
+1778.1026520053265,7.0,2024,Jaipur,Residential Lane,Unfurnished,Apartment,No,488949.0
+2073.275649274792,6.0,2019,Gurugram,Residential Lane,Unfurnished,Apartment,Yes,586039.0
+2437.793992810187,5.0,2004,Noida,Corner Plot,Semi-Furnished,Apartment,No,611494.0
+3073.9531673250785,7.0,2023,Kanpur,Corner Plot,Semi-Furnished,Villa,No,863975.0
+1963.7007618098703,4.0,1998,Delhi,Main Road,Semi-Furnished,Independent House,No,584246.0
+2754.3212936002024,4.0,2023,Kanpur,Residential Lane,Semi-Furnished,Apartment,Yes,621367.0
+2870.2644625289468,6.0,1996,Kanpur,Residential Lane,Unfurnished,Apartment,No,616245.0
+3666.797872276005,7.0,1997,Kanpur,Gated Society,Unfurnished,Apartment,No,823572.0
+2326.5305863500253,3.0,2016,Prayagraj,Main Road,Semi-Furnished,Apartment,Yes,572398.0
+2097.1315041189036,7.0,1992,Gurugram,Corner Plot,Furnished,Independent House,Yes,742468.0
+2549.2555310805487,7.0,1995,Jaipur,Highway Facing,Semi-Furnished,Independent House,No,668968.0
+2959.1089087439177,5.0,1989,Noida,Highway Facing,Furnished,Villa,No,853016.0
+1054.8708490308297,7.0,1990,Jaipur,Corner Plot,Furnished,Apartment,No,393976.0
+2046.355698522671,2.0,1992,Jaipur,Gated Society,Unfurnished,Apartment,No,453081.0
+2228.7995934617943,5.0,1998,Indore,Corner Plot,Semi-Furnished,Duplex,No,604770.0
+10267.12432557602,7.0,1990,Indore,Main Road,Semi-Furnished,Villa,Yes,2071401.8395431293
+3326.789541734368,2.0,2015,Delhi,Main Road,Furnished,Independent House,No,836563.0
+1563.6822315237907,7.0,1996,Jaipur,Residential Lane,Furnished,Apartment,No,472668.0
+2402.3380024371836,6.0,1992,Noida,Corner Plot,Semi-Furnished,Apartment,No,611361.0
+2621.5136621148195,7.0,1989,Lucknow,Residential Lane,Semi-Furnished,Apartment,No,610022.0
+1150.019007306876,5.0,2018,Prayagraj,Residential Lane,Furnished,Villa,No,496056.0
+2482.465330401006,4.0,2009,Delhi,Gated Society,Semi-Furnished,Apartment,No,665865.0
+2999.1025043506293,5.0,2013,Kanpur,Gated Society,Semi-Furnished,Independent House,No,723703.0
+2863.2001313938235,5.0,1993,Indore,Residential Lane,Semi-Furnished,Apartment,No,608714.0
+1686.2151861227521,5.0,2016,Delhi,Highway Facing,Furnished,Apartment,No,587575.0
+2030.071991971151,5.0,2005,Indore,Gated Society,Semi-Furnished,Apartment,No,499530.0
+2657.48080037068,7.0,2001,Delhi,Corner Plot,Furnished,Apartment,No,763812.0
+3321.080941546957,2.0,1997,Kanpur,Highway Facing,Semi-Furnished,Independent House,Yes,734995.0
+2760.3477019846587,4.0,2012,Lucknow,Highway Facing,Semi-Furnished,Apartment,No,609974.0
+1661.3848733445507,6.0,1991,Noida,Residential Lane,Semi-Furnished,Villa,No,592390.0
+3164.257141136072,7.0,2001,Lucknow,Residential Lane,Unfurnished,Apartment,No,700394.0
+1189.6012495686755,5.0,1993,Noida,Gated Society,Semi-Furnished,Duplex,Yes,488419.0
+2935.0099918992532,4.0,1998,Jaipur,Main Road,Semi-Furnished,Duplex,No,733763.0
+,4.0,2023,Indore,Corner Plot,Semi-Furnished,Apartment,No,463656.0
+1895.8303509649115,5.0,1993,Delhi,Highway Facing,Semi-Furnished,Apartment,No,555886.0
+2739.3478833104637,,1996,Jaipur,Main Road,Furnished,Apartment,No,639892.0
+1080.9250800179302,2.0,1989,Kanpur,Gated Society,Unfurnished,Apartment,No,248640.0
+1989.2853545763037,6.0,1994,Jaipur,Gated Society,Unfurnished,Apartment,No,515876.0
+2852.5535705316784,5.0,2015,Noida,Residential Lane,Unfurnished,Villa,No,760414.0
+2040.5037691803143,5.0,2013,Jaipur,Highway Facing,,Independent House,No,549826.0
+1079.9016951130268,4.0,1992,Jaipur,Residential Lane,Semi-Furnished,Apartment,No,318597.0
+2373.9335718238726,4.0,2010,Lucknow,Main Road,Furnished,Independent House,No,658515.0
+1240.980068681905,7.0,2012,Noida,Residential Lane,Unfurnished,Apartment,No,418999.0
+2230.3030709612694,3.0,1989,Prayagraj,Highway Facing,Semi-Furnished,Independent House,Yes,562880.0
+1869.174017248025,3.0,2004,Prayagraj,Corner Plot,Furnished,Duplex,No,530841.0
+,6.0,2018,Noida,Highway Facing,Furnished,Apartment,No,820908.0
+1211.7654382731027,4.0,1992,Prayagraj,Corner Plot,,Duplex,No,403417.0
+1730.3973018725926,3.0,1999,Indore,Gated Society,Furnished,Apartment,No,452494.0
+1685.8123190076467,2.0,2018,Indore,Highway Facing,Furnished,Apartment,No,425631.0
+3588.5946259525126,3.0,2012,Kanpur,Highway Facing,Unfurnished,Independent House,No,746609.0
+2210.70185165516,3.0,2015,Lucknow,Highway Facing,Semi-Furnished,Apartment,No,496171.0
+2440.2959057606345,4.0,1996,Noida,Main Road,Unfurnished,Apartment,Yes,619353.0
+2889.4525915735526,7.0,2008,Kanpur,Gated Society,Semi-Furnished,Independent House,No,803015.0
+1349.5308314461317,5.0,2003,Gurugram,Corner Plot,Furnished,Apartment,No,452776.0
+2329.0720220317144,4.0,2008,Kanpur,Corner Plot,,Independent House,No,605846.0
+1602.0066236491061,6.0,2006,Kanpur,Corner Plot,Semi-Furnished,Duplex,No,532257.0
+700.0,6.0,1998,Indore,Corner Plot,Semi-Furnished,Apartment,No,264649.0
+2765.7356712168576,4.0,2010,Gurugram,Highway Facing,Unfurnished,Apartment,Yes,680443.0
+2450.937218690693,4.0,1994,Indore,Main Road,Furnished,Apartment,No,529965.0
+1801.115977849218,7.0,2010,Jaipur,Gated Society,Unfurnished,Duplex,No,586093.0
+1465.7583007234937,5.0,1990,Lucknow,Gated Society,Semi-Furnished,Apartment,No,435487.0
+2461.0484170617356,7.0,1988,Noida,Corner Plot,Unfurnished,Duplex,No,699925.0
+3558.1740777047435,7.0,1989,Kanpur,Highway Facing,Unfurnished,Apartment,No,736329.0
+2179.8809780677348,4.0,2011,Prayagraj,Residential Lane,Semi-Furnished,Duplex,No,533498.0
+,6.0,2022,Delhi,Main Road,Unfurnished,Independent House,No,533436.0
+3022.318425608062,4.0,2011,Gurugram,Residential Lane,Unfurnished,Independent House,Yes,780760.0
